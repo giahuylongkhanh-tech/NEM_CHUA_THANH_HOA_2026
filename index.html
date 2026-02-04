@@ -1,0 +1,1311 @@
+<html lang="vi"><head><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImQ1OTQzZDdlNWZhYTIxZjcyOTJjMzI3MGY3ZDBjNWJmNDE5MjJmOTciLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwMDUwMjY2ODY2MDk3NjMzMDM1NyIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzhkNjM2ZWM0OTMxOWI3YTVfY2hvX3F1ZV90ZXQuaHRtbC01NDIifSwiZXhwIjoxNzcwMjI2MDAwLCJpYXQiOjE3NzAyMjI0MDAsImFsZyI6IlJTMjU2In0.aiEuP33UN_gOKpe-eTCYOXMzOJ3zCMroa2GGc8xjWwFfZTbpsvojdsCTtJnKGGaqQWQKKWtBrocmJuoHhZN2mOyNQdn7-4Bd1yYKvm9fTQuifDmzZKYPEzfPlmxTnOY8VHC43bEfWnHt6IBC7qO7WGYeako9Pw5LgSkiDKDvunXocBCoFDJ_LQI71EGiWmJYZ6xh2eE0ZuQcFN3q3nS3-tjuD4NzDgP0GnPQTS-HkknruFxQdPmFP-2W29ZGxvVvetlcg6oHrEMj45uxAmZ3GUIFHhTM5EpL9swqeDGzZQvWXYdn8Jf9pzsagejwCEahfuHWShcmOX5Ptwr8WqP19A","c_8d636ec49319b7a5_cho_que_tet.html-542")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-3-pro-image-preview-11-2025","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>NEM CHUA THANH HÓA - Đậm Đà Hương Vị Xứ Thanh</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" crossorigin="anonymous"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&amp;family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
+    <style>
+        /* MÀU CHỦ ĐẠO CỐ ĐỊNH: Xanh Lá Chuối Đậm */
+        :root { --primary-color: #15803d; }
+        
+        body { font-family: 'Roboto', sans-serif; background-color: #f9fafb; -webkit-tap-highlight-color: transparent; }
+        .font-serif-custom { font-family: 'Merriweather', serif; }
+        
+        /* Dynamic Classes */
+        .u-bg-primary { background-color: var(--primary-color) !important; }
+        .u-text-primary { color: var(--primary-color) !important; }
+        .u-border-primary { border-color: var(--primary-color) !important; }
+        .u-hover-bg-primary:hover { background-color: var(--primary-color) !important; color: white !important; }
+        .u-hover-text-primary:hover { color: var(--primary-color) !important; }
+        .u-focus-ring:focus { --tw-ring-color: var(--primary-color); }
+
+        .banner-gradient { background: linear-gradient(to top, rgba(0,0,0,0.8), transparent); }
+        .admin-tab-active { background-color: #f0fdf4; color: var(--primary-color); border-bottom: 2px solid var(--primary-color); font-weight: bold; }
+        .admin-tab-inactive { color: #6b7280; hover:text-gray-900; }
+        
+        @keyframes slideInLeft { from { transform: translateX(-100%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+        .notify-anim { animation: slideInLeft 0.5s ease-out; }
+        .zalo-spin:hover { animation: spin 1s linear infinite; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .news-card:hover .news-img { transform: scale(1.05); }
+        .marquee-container { overflow: hidden; white-space: nowrap; }
+        .marquee-content { display: inline-block; padding-left: 100%; animation: marquee 30s linear infinite; }
+        @keyframes marquee { 0% { transform: translate(0, 0); } 100% { transform: translate(-100%, 0); } }
+        .marquee-container:hover .marquee-content { animation-play-state: paused; }
+        .receipt-pattern { background-image: radial-gradient(#e5e7eb 1px, transparent 1px); background-size: 10px 10px; }
+        
+        /* Auto Scroll Animation */
+        @keyframes scrollUp { 0% { transform: translateY(0); } 100% { transform: translateY(-50%); } }
+        .animate-scroll-up { animation: scrollUp 20s linear infinite; }
+        .animate-scroll-up:hover { animation-play-state: paused; }
+
+        .custom-scroll::-webkit-scrollbar { width: 4px; }
+        .custom-scroll::-webkit-scrollbar-track { background: #f1f1f1; }
+        .custom-scroll::-webkit-scrollbar-thumb { background: #ccc; border-radius: 4px; }
+        #loading-overlay { position: fixed; inset: 0; background: rgba(255,255,255,0.95); z-index: 9999; display: flex; justify-content: center; align-items: center; transition: opacity 0.5s; }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.inset-x-0{left:0px;right:0px}.-right-1{right:-0.25rem}.-top-1{top:-0.25rem}.bottom-0{bottom:0px}.bottom-4{bottom:1rem}.bottom-6{bottom:1.5rem}.left-4{left:1rem}.right-0{right:0px}.right-1{right:0.25rem}.right-4{right:1rem}.right-6{right:1.5rem}.top-0{top:0px}.top-1{top:0.25rem}.top-1\/2{top:50%}.top-24{top:6rem}.top-4{top:1rem}.right-2{right:0.5rem}.top-2{top:0.5rem}.z-10{z-index:10}.z-40{z-index:40}.z-50{z-index:50}.z-\[100\]{z-index:100}.z-\[110\]{z-index:110}.z-\[120\]{z-index:120}.z-\[150\]{z-index:150}.col-span-1{grid-column:span 1 / span 1}.mx-4{margin-left:1rem;margin-right:1rem}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-1{margin-bottom:0.25rem}.mb-10{margin-bottom:2.5rem}.mb-2{margin-bottom:0.5rem}.mb-20{margin-bottom:5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mb-auto{margin-bottom:auto}.mr-1{margin-right:0.25rem}.mr-2{margin-right:0.5rem}.mt-1{margin-top:0.25rem}.mt-12{margin-top:3rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.ml-2{margin-left:0.5rem}.ml-auto{margin-left:auto}.mt-auto{margin-top:auto}.line-clamp-1{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1}.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-14{height:3.5rem}.h-16{height:4rem}.h-2\/3{height:66.666667%}.h-4{height:1rem}.h-5{height:1.25rem}.h-64{height:16rem}.h-\[300px\]{height:300px}.h-full{height:100%}.h-12{height:3rem}.h-48{height:12rem}.max-h-48{max-height:12rem}.max-h-\[90vh\]{max-height:90vh}.min-h-\[600px\]{min-height:600px}.min-h-\[40px\]{min-height:40px}.w-10{width:2.5rem}.w-14{width:3.5rem}.w-20{width:5rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-fit{width:-moz-fit-content;width:fit-content}.w-full{width:100%}.w-12{width:3rem}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.max-w-7xl{max-width:80rem}.max-w-\[280px\]{max-width:280px}.max-w-\[320px\]{max-width:320px}.max-w-lg{max-width:32rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.flex-shrink-0{flex-shrink:0}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-32{--tw-translate-y:8rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.rotate-12{--tw-rotate:12deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.scale-95{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes bounce{0%, 100%{transform:translateY(-25%);animation-timing-function:cubic-bezier(0.8,0,1,1)}50%{transform:none;animation-timing-function:cubic-bezier(0,0,0.2,1)}}.animate-bounce{animation:bounce 1s infinite}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-12{gap:3rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-x-6 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1.5rem * var(--tw-space-x-reverse));margin-left:calc(1.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-12 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(3rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(3rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-x-1 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.25rem * var(--tw-space-x-reverse));margin-left:calc(0.25rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-gray-100 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(243 244 246 / var(--tw-divide-opacity, 1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-b-2xl{border-bottom-right-radius:1rem;border-bottom-left-radius:1rem}.rounded-l-full{border-top-left-radius:9999px;border-bottom-left-radius:9999px}.rounded-t-2xl{border-top-left-radius:1rem;border-top-right-radius:1rem}.rounded-t-full{border-top-left-radius:9999px;border-top-right-radius:9999px}.rounded-t-lg{border-top-left-radius:0.5rem;border-top-right-radius:0.5rem}.border{border-width:1px}.border-2{border-width:2px}.border-4{border-width:4px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-l-4{border-left-width:4px}.border-t{border-top-width:1px}.border-t-4{border-top-width:4px}.border-dashed{border-style:dashed}.border-double{border-style:double}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.border-gray-700{--tw-border-opacity:1;border-color:rgb(55 65 81 / var(--tw-border-opacity, 1))}.border-gray-800{--tw-border-opacity:1;border-color:rgb(31 41 55 / var(--tw-border-opacity, 1))}.border-white{--tw-border-opacity:1;border-color:rgb(255 255 255 / var(--tw-border-opacity, 1))}.border-white\/20{border-color:rgb(255 255 255 / 0.2)}.border-yellow-100{--tw-border-opacity:1;border-color:rgb(254 249 195 / var(--tw-border-opacity, 1))}.border-yellow-200{--tw-border-opacity:1;border-color:rgb(254 240 138 / var(--tw-border-opacity, 1))}.border-yellow-400{--tw-border-opacity:1;border-color:rgb(250 204 21 / var(--tw-border-opacity, 1))}.border-gray-50{--tw-border-opacity:1;border-color:rgb(249 250 251 / var(--tw-border-opacity, 1))}.border-red-50{--tw-border-opacity:1;border-color:rgb(254 242 242 / var(--tw-border-opacity, 1))}.bg-black\/20{background-color:rgb(0 0 0 / 0.2)}.bg-black\/50{background-color:rgb(0 0 0 / 0.5)}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-black\/70{background-color:rgb(0 0 0 / 0.7)}.bg-black\/80{background-color:rgb(0 0 0 / 0.8)}.bg-blue-500{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity, 1))}.bg-blue-600{--tw-bg-opacity:1;background-color:rgb(37 99 235 / var(--tw-bg-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-gray-200{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-gray-600{--tw-bg-opacity:1;background-color:rgb(75 85 99 / var(--tw-bg-opacity, 1))}.bg-gray-800{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-green-600{--tw-bg-opacity:1;background-color:rgb(22 163 74 / var(--tw-bg-opacity, 1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-red-500{--tw-bg-opacity:1;background-color:rgb(239 68 68 / var(--tw-bg-opacity, 1))}.bg-red-600{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/20{background-color:rgb(255 255 255 / 0.2)}.bg-white\/60{background-color:rgb(255 255 255 / 0.6)}.bg-yellow-100{--tw-bg-opacity:1;background-color:rgb(254 249 195 / var(--tw-bg-opacity, 1))}.bg-yellow-400{--tw-bg-opacity:1;background-color:rgb(250 204 21 / var(--tw-bg-opacity, 1))}.bg-yellow-50{--tw-bg-opacity:1;background-color:rgb(254 252 232 / var(--tw-bg-opacity, 1))}.bg-blue-400{--tw-bg-opacity:1;background-color:rgb(96 165 250 / var(--tw-bg-opacity, 1))}.bg-pink-600{--tw-bg-opacity:1;background-color:rgb(219 39 119 / var(--tw-bg-opacity, 1))}.bg-purple-600{--tw-bg-opacity:1;background-color:rgb(147 51 234 / var(--tw-bg-opacity, 1))}.bg-yellow-600{--tw-bg-opacity:1;background-color:rgb(202 138 4 / var(--tw-bg-opacity, 1))}.bg-cover{background-size:cover}.bg-center{background-position:center}.object-cover{object-fit:cover}.p-0{padding:0px}.p-1{padding:0.25rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-20{padding-bottom:5rem}.pb-12{padding-bottom:3rem}.pb-2{padding-bottom:0.5rem}.pb-4{padding-bottom:1rem}.pb-8{padding-bottom:2rem}.pl-11{padding-left:2.75rem}.pl-3{padding-left:0.75rem}.pt-12{padding-top:3rem}.pt-4{padding-top:1rem}.pt-8{padding-top:2rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.align-middle{vertical-align:middle}.font-sans{font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-9xl{font-size:8rem;line-height:1}.text-\[10px\]{font-size:10px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-\[11px\]{font-size:11px}.text-\[6px\]{font-size:6px}.font-bold{font-weight:700}.font-medium{font-weight:500}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-green-400{--tw-text-opacity:1;color:rgb(74 222 128 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-red-800{--tw-text-opacity:1;color:rgb(153 27 27 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-white\/70{color:rgb(255 255 255 / 0.7)}.text-white\/90{color:rgb(255 255 255 / 0.9)}.text-yellow-300{--tw-text-opacity:1;color:rgb(253 224 71 / var(--tw-text-opacity, 1))}.text-yellow-400{--tw-text-opacity:1;color:rgb(250 204 21 / var(--tw-text-opacity, 1))}.text-blue-500{--tw-text-opacity:1;color:rgb(59 130 246 / var(--tw-text-opacity, 1))}.text-gray-200{--tw-text-opacity:1;color:rgb(229 231 235 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.text-red-700{--tw-text-opacity:1;color:rgb(185 28 28 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-green-600{--tw-text-opacity:1;color:rgb(22 163 74 / var(--tw-text-opacity, 1))}.line-through{-webkit-text-decoration-line:line-through;text-decoration-line:line-through}.no-underline{-webkit-text-decoration-line:none;text-decoration-line:none}.placeholder-white\/70::placeholder{color:rgb(255 255 255 / 0.7)}.opacity-0{opacity:0}.opacity-10{opacity:0.1}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_-4px_6px_-1px_rgba\(0\2c 0\2c 0\2c 0\.1\)\]{--tw-shadow:0 -4px 6px -1px rgba(0,0,0,0.1);--tw-shadow-colored:0 -4px 6px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-\[0_-5px_15px_rgba\(0\2c 0\2c 0\2c 0\.05\)\]{--tw-shadow:0 -5px 15px rgba(0,0,0,0.05);--tw-shadow-colored:0 -5px 15px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.outline-none{outline:2px solid transparent;outline-offset:2px}.backdrop-blur{--tw-backdrop-blur:blur(8px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.duration-300{transition-duration:300ms}.duration-500{transition-duration:500ms}.duration-700{transition-duration:700ms}.ease-in-out{transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1)}.hover\:-translate-y-1:hover{--tw-translate-y:-0.25rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.hover\:bg-blue-700:hover{--tw-bg-opacity:1;background-color:rgb(29 78 216 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-100:hover{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-200:hover{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-300:hover{--tw-bg-opacity:1;background-color:rgb(209 213 219 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-900:hover{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.hover\:bg-green-700:hover{--tw-bg-opacity:1;background-color:rgb(21 128 61 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202 / var(--tw-bg-opacity, 1))}.hover\:bg-red-700:hover{--tw-bg-opacity:1;background-color:rgb(185 28 28 / var(--tw-bg-opacity, 1))}.hover\:bg-white:hover{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/30:hover{background-color:rgb(255 255 255 / 0.3)}.hover\:bg-yellow-300:hover{--tw-bg-opacity:1;background-color:rgb(253 224 71 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-100:hover{--tw-bg-opacity:1;background-color:rgb(219 234 254 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-50:hover{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.hover\:bg-blue-500:hover{--tw-bg-opacity:1;background-color:rgb(59 130 246 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-50:hover{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.hover\:bg-pink-700:hover{--tw-bg-opacity:1;background-color:rgb(190 24 93 / var(--tw-bg-opacity, 1))}.hover\:bg-purple-700:hover{--tw-bg-opacity:1;background-color:rgb(126 34 206 / var(--tw-bg-opacity, 1))}.hover\:bg-red-50:hover{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.hover\:bg-yellow-700:hover{--tw-bg-opacity:1;background-color:rgb(161 98 7 / var(--tw-bg-opacity, 1))}.hover\:text-gray-500:hover{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.hover\:text-red-600:hover{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.hover\:text-yellow-300:hover{--tw-text-opacity:1;color:rgb(253 224 71 / var(--tw-text-opacity, 1))}.hover\:opacity-90:hover{opacity:0.9}.hover\:shadow-lg:hover{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-md:hover{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:bg-white:focus{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.focus\:text-gray-800:focus{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-1:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-gray-300:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(209 213 219 / var(--tw-ring-opacity, 1))}.focus\:ring-gray-400:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(156 163 175 / var(--tw-ring-opacity, 1))}.group:focus-within .group-focus-within\:text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:scale-110{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:bg-black\/10{background-color:rgb(0 0 0 / 0.1)}.group:hover .group-hover\:text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:flex{display:flex}}@media (min-width: 768px){.md\:col-span-2{grid-column:span 2 / span 2}.md\:block{display:block}.md\:flex{display:flex}.md\:h-80{height:20rem}.md\:h-\[400px\]{height:400px}.md\:w-1\/2{width:50%}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:p-8{padding:2rem}.md\:text-3xl{font-size:1.875rem;line-height:2.25rem}.md\:text-4xl{font-size:2.25rem;line-height:2.5rem}}@media (min-width: 1024px){.lg\:col-span-1{grid-column:span 1 / span 1}.lg\:col-span-2{grid-column:span 2 / span 2}.lg\:col-span-3{grid-column:span 3 / span 3}.lg\:flex{display:flex}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style></head>
+<body class="text-gray-700 relative pb-20">
+
+    <!-- LOADING SCREEN -->
+    <div id="loading-overlay" class="opacity-0 pointer-events-none">
+        <div class="text-center">
+            <i class="fas fa-circle-notch fa-spin text-4xl u-text-primary mb-2"></i>
+            <p class="text-gray-600 font-serif-custom font-bold">NEM CHUA THANH HÓA</p>
+            <p class="text-xs text-gray-400">Đang tải...</p>
+        </div>
+    </div>
+
+    <!-- TOP NAVIGATION -->
+    <nav class="u-bg-primary text-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+            <!-- Logo -->
+            <div class="flex items-center gap-3 cursor-pointer flex-shrink-0" onclick="switchView('home')" title="Về trang chủ">
+                <div id="logo-wrapper" class="w-10 h-10 bg-white rounded-full flex items-center justify-center u-text-primary border-2 border-yellow-400 overflow-hidden"><i class="fas fa-leaf text-xl"></i></div>
+                <div class="hidden sm:flex flex-col">
+                    <h1 class="text-xl font-bold uppercase tracking-wide leading-none">NEM CHUA THANH HÓA</h1>
+                    <span class="text-[10px] text-white/90 uppercase tracking-wider">Đậm Đà Hương Vị Xứ Thanh</span>
+                </div>
+            </div>
+
+            <!-- Search -->
+            <div class="flex-1 max-w-2xl mx-4 hidden md:block">
+                <div class="relative group"><input type="text" id="search-input" onkeyup="searchProducts()" placeholder="Bạn muốn tìm gì hôm nay?..." class="w-full bg-white/20 text-white placeholder-white/70 rounded-full py-2.5 px-5 pl-11 focus:outline-none focus:bg-white focus:text-gray-800 transition shadow-inner"><i class="fas fa-search absolute left-4 top-1/2 -translate-y-1/2 text-white/70 group-focus-within:text-gray-400 transition"></i></div>
+            </div>
+
+            <!-- Menu -->
+            <div class="hidden lg:flex items-center space-x-6 text-sm font-medium uppercase flex-shrink-0">
+                <a href="#" class="hover:text-yellow-300 transition" onclick="showGuide()"><i class="fas fa-question-circle mr-1"></i> Hướng Dẫn</a>
+            </div>
+
+            <!-- Actions -->
+            <div class="flex items-center gap-3 flex-shrink-0">
+                <button onclick="requestAdminAccess()" class="bg-white/20 hover:bg-white/30 text-white text-xs px-3 py-2 rounded-full transition shadow-sm flex items-center gap-2" title="Quản lý"><i class="fas fa-user-cog"></i> <span class="hidden sm:inline">Quản Trị</span></button>
+                <button onclick="toggleCart()" class="bg-red-600 text-white px-4 py-2 rounded-full font-bold text-sm shadow hover:bg-red-700 transition flex items-center gap-2 relative border border-white/20"><i class="fas fa-shopping-basket"></i> <span class="hidden sm:inline">GIỎ HÀNG</span><span id="cart-badge" class="bg-yellow-400 text-red-800 text-[10px] w-5 h-5 rounded-full flex items-center justify-center absolute -top-1 -right-1 font-bold shadow-sm hidden">0</span></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MARQUEE BAR -->
+    <div class="bg-yellow-100 border-b border-yellow-200 text-red-600 font-bold text-sm py-2 marquee-container"><div class="marquee-content flex items-center gap-12" id="marquee-content-display"><span>🎉 Chúc Mừng Năm Mới! Kính chúc Quý khách một năm An Khang Thịnh Vượng!</span><span>☎️ Hotline/Zalo: 0986.342.163</span><span>🚚 Giao hàng hỏa tốc</span></div></div>
+
+    <!-- VIEW: STOREFRONT -->
+    <main id="view-store" class="max-w-7xl mx-auto px-4 py-6 space-y-12 hidden">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <!-- BANNER -->
+            <div class="lg:col-span-2 relative h-[300px] md:h-[400px] rounded-2xl overflow-hidden shadow-lg group bg-gray-200">
+                <div id="banner-track" class="flex h-full w-full transition-transform duration-700 ease-in-out" style="transform: translateX(0%);"><div class="w-full h-full flex-shrink-0 bg-cover bg-center transition-all duration-700" style="background-image: url('https://img.freepik.com/premium-photo/candied-ginger-tet-holiday-vietnam_110488-1886.jpg')"></div><div class="w-full h-full flex-shrink-0 bg-cover bg-center transition-all duration-700" style="background-image: url('https://bizweb.dktcdn.net/thumb/1024x1024/100/356/055/products/mien-dong-dien-bien-loai-1.jpg')"></div><div class="w-full h-full flex-shrink-0 bg-cover bg-center transition-all duration-700" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/4/43/B%C3%A1nh_ch%C6%B0ng_tranh_kh%C3%BAc.jpg')"></div></div>
+                <div class="absolute inset-x-0 bottom-0 h-2/3 banner-gradient flex flex-col justify-end p-8 pointer-events-none">
+                    <div class="pointer-events-auto">
+                        <span class="text-yellow-300 font-bold tracking-widest text-sm mb-2 animate-pulse">🔥 SẢN PHẨM HOT</span>
+                        <h2 id="banner-title" class="text-3xl md:text-4xl text-white font-bold font-serif-custom mb-3 shadow-text transition-opacity duration-300" style="opacity: 1;">Mứt Tết Cổ Truyền</h2>
+                        <button onclick="scrollToProducts()" class="bg-white u-text-primary px-6 py-2 rounded-full text-sm font-bold w-fit hover:bg-yellow-300 transition shadow-lg">Mua Ngay</button>
+                    </div>
+                </div>
+                <button onclick="prevSlide()" class="absolute left-4 top-1/2 -translate-y-1/2 bg-black/20 hover:bg-white text-white hover:u-text-primary w-10 h-10 rounded-full flex items-center justify-center backdrop-blur transition z-10"><i class="fas fa-chevron-left"></i></button>
+                <button onclick="nextSlide()" class="absolute right-4 top-1/2 -translate-y-1/2 bg-black/20 hover:bg-white text-white hover:u-text-primary w-10 h-10 rounded-full flex items-center justify-center backdrop-blur transition z-10"><i class="fas fa-chevron-right"></i></button>
+            </div>
+
+            <!-- Top Selling -->
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden h-[300px] md:h-[400px] flex flex-col">
+                <div class="bg-red-600 text-white p-4 text-center font-bold uppercase tracking-wide flex items-center justify-center gap-2 relative z-10 shadow-sm">
+                    <i class="fas fa-fire text-yellow-300 animate-pulse"></i> Đặc Sản Bán Chạy
+                </div>
+                <div class="flex-1 overflow-hidden p-2 relative bg-gray-50" id="top-selling-scroll-box">
+                    <div id="top-selling-list" class="space-y-2 animate-scroll-up"><div class="flex items-center gap-3 p-3 bg-white hover:bg-gray-50 rounded-xl transition cursor-pointer group border border-gray-100 shadow-sm" onclick="viewProductDetail(1002)"><img src="https://bizweb.dktcdn.net/thumb/1024x1024/100/356/055/products/mien-dong-dien-bien-loai-1.jpg" class="w-14 h-14 rounded-lg object-cover border border-gray-200"><div class="flex-1"><h4 class="text-sm font-bold text-gray-800 group-hover:text-red-600 line-clamp-1">MIẾN DONG ĐIỆN BIÊN</h4><div class="text-red-600 font-bold text-xs mt-1">80.000 ₫ / kg</div></div><span class="text-[10px] text-gray-500 bg-gray-100 px-2 py-1 rounded-full whitespace-nowrap">Bán 537</span></div><div class="flex items-center gap-3 p-3 bg-white hover:bg-gray-50 rounded-xl transition cursor-pointer group border border-gray-100 shadow-sm" onclick="viewProductDetail(1001)"><img src="https://cdn.tgdd.vn/Files/2019/02/20/1150868/cach-lam-kim-chi-cai-thao-truyen-thong-han-quoc-gion-ngon-chuan-vi-202201140954371490.jpg" class="w-14 h-14 rounded-lg object-cover border border-gray-200"><div class="flex-1"><h4 class="text-sm font-bold text-gray-800 group-hover:text-red-600 line-clamp-1">Kim Chi Hàn Quốc</h4><div class="text-red-600 font-bold text-xs mt-1">90.000 ₫ / hộp</div></div><span class="text-[10px] text-gray-500 bg-gray-100 px-2 py-1 rounded-full whitespace-nowrap">Bán 533</span></div><div class="flex items-center gap-3 p-3 bg-white hover:bg-gray-50 rounded-xl transition cursor-pointer group border border-gray-100 shadow-sm" onclick="viewProductDetail(1002)"><img src="https://bizweb.dktcdn.net/thumb/1024x1024/100/356/055/products/mien-dong-dien-bien-loai-1.jpg" class="w-14 h-14 rounded-lg object-cover border border-gray-200"><div class="flex-1"><h4 class="text-sm font-bold text-gray-800 group-hover:text-red-600 line-clamp-1">MIẾN DONG ĐIỆN BIÊN</h4><div class="text-red-600 font-bold text-xs mt-1">80.000 ₫ / kg</div></div><span class="text-[10px] text-gray-500 bg-gray-100 px-2 py-1 rounded-full whitespace-nowrap">Bán 537</span></div><div class="flex items-center gap-3 p-3 bg-white hover:bg-gray-50 rounded-xl transition cursor-pointer group border border-gray-100 shadow-sm" onclick="viewProductDetail(1001)"><img src="https://cdn.tgdd.vn/Files/2019/02/20/1150868/cach-lam-kim-chi-cai-thao-truyen-thong-han-quoc-gion-ngon-chuan-vi-202201140954371490.jpg" class="w-14 h-14 rounded-lg object-cover border border-gray-200"><div class="flex-1"><h4 class="text-sm font-bold text-gray-800 group-hover:text-red-600 line-clamp-1">Kim Chi Hàn Quốc</h4><div class="text-red-600 font-bold text-xs mt-1">90.000 ₫ / hộp</div></div><span class="text-[10px] text-gray-500 bg-gray-100 px-2 py-1 rounded-full whitespace-nowrap">Bán 533</span></div><div class="flex items-center gap-3 p-3 bg-white hover:bg-gray-50 rounded-xl transition cursor-pointer group border border-gray-100 shadow-sm" onclick="viewProductDetail(1002)"><img src="https://bizweb.dktcdn.net/thumb/1024x1024/100/356/055/products/mien-dong-dien-bien-loai-1.jpg" class="w-14 h-14 rounded-lg object-cover border border-gray-200"><div class="flex-1"><h4 class="text-sm font-bold text-gray-800 group-hover:text-red-600 line-clamp-1">MIẾN DONG ĐIỆN BIÊN</h4><div class="text-red-600 font-bold text-xs mt-1">80.000 ₫ / kg</div></div><span class="text-[10px] text-gray-500 bg-gray-100 px-2 py-1 rounded-full whitespace-nowrap">Bán 537</span></div><div class="flex items-center gap-3 p-3 bg-white hover:bg-gray-50 rounded-xl transition cursor-pointer group border border-gray-100 shadow-sm" onclick="viewProductDetail(1001)"><img src="https://cdn.tgdd.vn/Files/2019/02/20/1150868/cach-lam-kim-chi-cai-thao-truyen-thong-han-quoc-gion-ngon-chuan-vi-202201140954371490.jpg" class="w-14 h-14 rounded-lg object-cover border border-gray-200"><div class="flex-1"><h4 class="text-sm font-bold text-gray-800 group-hover:text-red-600 line-clamp-1">Kim Chi Hàn Quốc</h4><div class="text-red-600 font-bold text-xs mt-1">90.000 ₫ / hộp</div></div><span class="text-[10px] text-gray-500 bg-gray-100 px-2 py-1 rounded-full whitespace-nowrap">Bán 533</span></div></div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Products -->
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+            <div class="lg:col-span-1 space-y-6">
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden sticky top-24"><div class="u-bg-primary text-white px-4 py-3 font-bold flex items-center gap-2"><i class="fas fa-list"></i> Danh Mục</div><ul class="divide-y divide-gray-100 text-sm" id="category-list-client"><li><button onclick="filterCategory('all')" class="w-full text-left px-4 py-3 font-bold u-text-primary border-l-4 u-border-primary bg-gray-50 transition"><i class="fas fa-circle text-[6px] mr-2 align-middle"></i> Tất cả</button></li><li><button onclick="filterCategory('Mứt Tết')" class="w-full text-left px-4 py-3 text-gray-600 hover:u-text-primary hover:bg-gray-50 transition"><i class="fas fa-circle text-[6px] text-gray-300 mr-2 align-middle"></i> Mứt Tết</button></li><li><button onclick="filterCategory('Đồ Khô')" class="w-full text-left px-4 py-3 text-gray-600 hover:u-text-primary hover:bg-gray-50 transition"><i class="fas fa-circle text-[6px] text-gray-300 mr-2 align-middle"></i> Đồ Khô</button></li><li><button onclick="filterCategory('Đặc Sản')" class="w-full text-left px-4 py-3 text-gray-600 hover:u-text-primary hover:bg-gray-50 transition"><i class="fas fa-circle text-[6px] text-gray-300 mr-2 align-middle"></i> Đặc Sản</button></li><li><button onclick="filterCategory('Quà Biếu')" class="w-full text-left px-4 py-3 text-gray-600 hover:u-text-primary hover:bg-gray-50 transition"><i class="fas fa-circle text-[6px] text-gray-300 mr-2 align-middle"></i> Quà Biếu</button></li></ul></div>
+            </div>
+            <div class="lg:col-span-3" id="product-section">
+                <div class="flex items-center justify-between mb-6 bg-white p-4 rounded-xl shadow-sm"><h3 class="text-lg font-bold text-gray-800 uppercase border-l-4 u-border-primary pl-3">Tất cả sản phẩm</h3><span id="product-count" class="text-xs u-text-primary bg-gray-100 px-3 py-1 rounded-full border border-gray-200">Tổng: 2 món</span></div>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4" id="product-list"><div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-all duration-300 group flex flex-col h-full"><div class="relative h-48 overflow-hidden bg-gray-100 group" onclick="viewProductDetail(1001)"><img src="https://cdn.tgdd.vn/Files/2019/02/20/1150868/cach-lam-kim-chi-cai-thao-truyen-thong-han-quoc-gion-ngon-chuan-vi-202201140954371490.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-700"><div class="absolute top-2 right-2 bg-yellow-400 text-red-700 text-[10px] font-bold px-2 py-1 rounded shadow-sm">-10%</div></div><div class="p-3 flex flex-col flex-1"><div class="text-[10px] u-text-primary font-bold uppercase mb-1">Đồ Khô</div><h4 class="text-sm font-bold text-gray-800 line-clamp-2 min-h-[40px] mb-1 u-hover-text-primary cursor-pointer" onclick="viewProductDetail(1001)">Kim Chi Hàn Quốc</h4><div class="mt-auto"><div class="flex items-center mb-3"><span class="text-red-600 font-bold text-lg">90.000 ₫ / hộp</span><span class="text-xs text-gray-400 line-through ml-2">100.000 ₫</span></div><button onclick="addToCart(1001)" class="w-full bg-red-600 hover:bg-red-700 text-white font-bold text-xs py-2 rounded-lg transition flex items-center justify-center gap-2"><i class="fas fa-cart-plus"></i> THÊM VÀO GIỎ</button></div></div></div><div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-all duration-300 group flex flex-col h-full"><div class="relative h-48 overflow-hidden bg-gray-100 group" onclick="viewProductDetail(1002)"><img src="https://bizweb.dktcdn.net/thumb/1024x1024/100/356/055/products/mien-dong-dien-bien-loai-1.jpg" class="w-full h-full object-cover group-hover:scale-110 transition duration-700"></div><div class="p-3 flex flex-col flex-1"><div class="text-[10px] u-text-primary font-bold uppercase mb-1">Đồ Khô</div><h4 class="text-sm font-bold text-gray-800 line-clamp-2 min-h-[40px] mb-1 u-hover-text-primary cursor-pointer" onclick="viewProductDetail(1002)">MIẾN DONG ĐIỆN BIÊN</h4><div class="mt-auto"><div class="flex items-center mb-3"><span class="text-red-600 font-bold text-lg">80.000 ₫ / kg</span></div><button onclick="addToCart(1002)" class="w-full bg-red-600 hover:bg-red-700 text-white font-bold text-xs py-2 rounded-lg transition flex items-center justify-center gap-2"><i class="fas fa-cart-plus"></i> THÊM VÀO GIỎ</button></div></div></div></div>
+                <div id="empty-search" class="hidden text-center py-12"><i class="fas fa-search text-gray-300 text-4xl mb-3"></i><p class="text-gray-500">Không tìm thấy sản phẩm nào.</p></div>
+            </div>
+        </div>
+        <section id="news-section" class="pt-8 border-t border-gray-200"><div class="flex items-center justify-between mb-8"><h3 class="text-2xl font-bold u-text-primary uppercase font-serif-custom flex items-center gap-2"><i class="far fa-newspaper"></i> Tin Tức &amp; Sự Kiện</h3></div><div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="news-list-client">
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden group news-card cursor-pointer hover:shadow-md transition relative" onclick="viewNews(3001)">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="https://vinmec-prod.s3.amazonaws.com/images/20190123_082337_077399_gio-lua.max-1800x1800.jpg" class="w-full h-full object-cover transition duration-500 news-img">
+                        <div class="absolute inset-0 flex items-center justify-center bg-black/20 group-hover:bg-black/10 transition"><div class="w-12 h-12 u-bg-primary text-white rounded-full flex items-center justify-center shadow-lg transform group-hover:scale-110 transition"><i class="fas fa-play"></i></div></div>
+                    </div>
+                    <div class="p-5">
+                        <div class="text-[10px] u-text-primary font-bold uppercase mb-2">Mẹo Vặt</div>
+                        <h4 class="font-bold text-gray-800 mb-2 leading-tight u-hover-text-primary line-clamp-2">Cách chọn Giò Lụa ngon ngày Tết</h4>
+                        <div class="flex justify-between items-center text-[10px] text-gray-400">
+                            <span><i class="far fa-clock mr-1"></i> 15/01</span>
+                            <span class="u-text-primary font-bold"><i class="fab fa-youtube mr-1"></i> Xem Video</span>
+                        </div>
+                    </div>
+                </div></div></section>
+        <section id="reviews-section" class="pt-12 border-t border-gray-200"><div class="text-center mb-10"><h3 class="text-3xl font-bold u-text-primary uppercase font-serif-custom mb-2"><i class="fas fa-heart animate-pulse"></i> Khách Hàng Nói Gì?</h3><p id="reviews-slogan" class="text-gray-500 italic">...</p></div><div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="reviews-list-client"><div class="bg-white p-6 rounded-2xl shadow-sm border border-red-50 relative transform hover:-translate-y-1 transition duration-300"><i class="fas fa-quote-left text-4xl text-gray-200 absolute top-4 left-4"></i><p class="text-gray-600 italic mb-6 relative z-10 pt-4 leading-relaxed">"Nem chua giòn..."</p><div class="flex items-center gap-3 border-t border-gray-100 pt-4"><img src="https://ui-avatars.com/api/?name=Lan+Anh&amp;background=ffedd5&amp;color=c2410c" class="w-12 h-12 rounded-full border-2 border-white shadow-sm"><div><h5 class="font-bold text-sm text-gray-800">Chị Lan Anh</h5><div class="text-[11px] text-gray-400 flex items-center gap-1"><i class="fas fa-map-marker-alt"></i> Hà Nội</div></div><div class="ml-auto text-yellow-400 text-xs"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div></div></div></div></section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white mt-12 pt-12 pb-8 border-t-4 u-border-primary">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div><h4 class="text-xl font-bold text-yellow-400 mb-4 font-serif-custom uppercase tracking-wide">Liên Hệ</h4><ul class="space-y-4 text-sm text-gray-300" id="footer-contact-display"><li class="flex items-start gap-3"><i class="fas fa-map-marker-alt mt-1 text-red-500 text-lg"></i><span>Phường Bảo Vinh, Long Khánh</span></li><li class="flex items-center gap-3"><i class="fas fa-phone-alt text-red-500 text-lg"></i><span class="text-lg font-bold text-white">0986342163</span></li><li class="flex items-center gap-3"><i class="fas fa-envelope text-red-500 text-lg"></i><span>giahuylongkhanh@gmail.com</span></li></ul><div class="mt-6"><h5 class="text-xs font-bold text-gray-500 uppercase mb-3">Kết nối với chúng tôi</h5><div class="flex gap-4" id="footer-socials-display"><a href="#" class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center hover:bg-blue-700 transition shadow-lg transform hover:-translate-y-1"><i class="fab fa-facebook-f text-lg"></i></a><a href="https://zalo.me/0986342163" class="w-10 h-10 rounded-full bg-blue-400 flex items-center justify-center hover:bg-blue-500 transition shadow-lg transform hover:-translate-y-1 relative"><span class="font-bold text-white text-[10px] font-sans">Zalo</span></a><a href="#" class="w-10 h-10 rounded-full bg-pink-600 flex items-center justify-center hover:bg-pink-700 transition shadow-lg transform hover:-translate-y-1"><i class="fab fa-tiktok text-lg"></i></a></div></div></div>
+            <div><h4 class="text-xl font-bold text-yellow-400 mb-4 font-serif-custom uppercase tracking-wide">Thống Kê</h4><div class="bg-gray-800 p-5 rounded-xl border border-gray-700 shadow-inner text-sm space-y-2"><p>Đang truy cập: <span class="text-green-400 font-bold" id="stat-online">59</span></p><p>Hôm nay: <span class="text-yellow-400 font-bold" id="stat-today">1.306</span></p><p>Tổng lượt: <span class="text-white font-bold" id="stat-total">85.431</span></p></div></div>
+            <div><h4 class="text-xl font-bold text-yellow-400 mb-4 font-serif-custom uppercase tracking-wide">Về Chúng Tôi</h4><p class="text-gray-400 text-sm leading-relaxed mb-4" id="footer-about-display">Chợ Quê Online chuyên cung cấp các loại đặc sản vùng miền, quà biếu Tết chất lượng cao. Cam kết an toàn vệ sinh thực phẩm.</p></div>
+        </div>
+        <div class="text-center text-gray-500 text-xs mt-12 pt-8 border-t border-gray-800" id="footer-copyright">© 2024.</div>
+    </footer>
+
+    <!-- FLOATING WIDGETS -->
+    <div id="floating-widgets" class="hidden"><div class="fixed bottom-6 right-6 flex items-end gap-2 z-40"><div class="u-bg-primary text-white text-xs py-1 px-3 rounded-l-full rounded-t-full shadow-lg mb-4 animate-bounce hidden md:block">Chat Zalo ngay!</div><a href="https://zalo.me/0986342163" target="_blank" id="floating-zalo-btn" class="relative group cursor-pointer no-underline"><div class="w-14 h-14 bg-blue-500 rounded-full flex items-center justify-center shadow-xl border-2 border-white zalo-spin"><span class="font-bold text-white text-lg font-sans">Zalo</span></div><div class="absolute -top-1 -right-1 w-4 h-4 bg-red-500 rounded-full border-2 border-white"></div></a></div></div>
+
+    <!-- MODALS -->
+    <div id="product-detail-modal" class="fixed inset-0 bg-black/60 z-[100] hidden flex items-center justify-center backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300"><div class="bg-white rounded-2xl w-full max-w-4xl shadow-2xl relative transform scale-95 transition-transform duration-300 overflow-hidden flex flex-col md:flex-row max-h-[90vh]"><button onclick="closeProductDetail()" class="absolute top-4 right-4 text-gray-400 hover:text-red-600 z-10 bg-white rounded-full p-1 shadow"><i class="fas fa-times text-2xl"></i></button><div class="w-full md:w-1/2 bg-gray-100 p-4 flex flex-col"><div class="relative h-64 md:h-80 rounded-xl overflow-hidden mb-2 shadow-inner border border-gray-200"><img id="detail-main-img" src="" class="w-full h-full object-cover"></div><div class="flex gap-2 overflow-x-auto p-1" id="detail-thumbnails"></div></div><div class="w-full md:w-1/2 p-6 md:p-8 flex flex-col overflow-y-auto"><div class="mb-auto"><span id="detail-category" class="text-xs font-bold u-text-primary uppercase tracking-widest bg-gray-50 px-2 py-1 rounded">Danh mục</span><h2 id="detail-name" class="text-2xl md:text-3xl font-bold text-gray-800 mt-2 mb-2 font-serif-custom">Tên Sản Phẩm</h2><div class="flex items-center gap-3 mb-4"><span id="detail-price" class="text-3xl font-bold text-red-600">0 ₫</span><span id="detail-unit" class="text-sm text-gray-500 font-medium"></span><span id="detail-old-price" class="text-lg text-gray-400 line-through hidden">0 ₫</span><span id="detail-discount" class="bg-yellow-400 text-red-800 text-xs font-bold px-2 py-1 rounded hidden">-0%</span></div><div class="prose text-gray-600 text-sm mb-6"><p>📦 <strong>Quy cách:</strong> Đóng gói cẩn thận.</p><div id="detail-desc" class="mt-2 text-gray-500 italic">...</div></div></div><div class="border-t pt-4 mt-4"><button id="detail-add-btn" class="w-full bg-red-600 hover:bg-red-700 text-white text-lg font-bold py-3 rounded-xl shadow-lg flex items-center justify-center gap-2 transition"><i class="fas fa-cart-plus"></i> THÊM VÀO GIỎ NGAY</button></div></div></div></div>
+    <div id="cart-modal" class="fixed inset-0 bg-black/60 z-[100] hidden flex items-center justify-center backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300"><div class="bg-white p-0 rounded-2xl w-full max-w-md shadow-2xl relative transform scale-95 transition-transform duration-300 flex flex-col max-h-[90vh]"><div class="p-4 border-b flex justify-between items-center bg-gray-50 rounded-t-2xl"><h3 class="text-lg font-bold u-text-primary"><i class="fas fa-shopping-cart mr-2"></i> Giỏ Hàng</h3><button onclick="toggleCart()" class="text-gray-400 hover:u-text-primary"><i class="fas fa-times text-xl"></i></button></div><div id="cart-content" class="flex-1 overflow-y-auto p-4 bg-gray-50"><div id="cart-items" class="space-y-3 mb-4"><div class="text-center py-10 text-gray-400"><p>Giỏ trống</p></div></div><div id="checkout-form" class="bg-white p-4 rounded-xl shadow-sm border border-gray-200 hidden"><h4 class="font-bold text-gray-700 mb-3 border-b pb-2 text-sm uppercase">Thông tin nhận hàng</h4><div class="space-y-3"><input type="text" id="cust-name" placeholder="Họ và tên" class="w-full border p-2 rounded text-sm focus:ring-1 focus:ring-gray-300 outline-none"><input type="tel" id="cust-phone" placeholder="Số điện thoại" class="w-full border p-2 rounded text-sm focus:ring-1 focus:ring-gray-300 outline-none"><textarea id="cust-addr" placeholder="Địa chỉ giao hàng" class="w-full border p-2 rounded text-sm h-16 focus:ring-1 focus:ring-gray-300 outline-none"></textarea></div></div></div><div class="p-4 border-t bg-white rounded-b-2xl shadow-[0_-5px_15px_rgba(0,0,0,0.05)]"><div class="flex justify-between font-bold text-lg mb-4"><span>Tổng cộng:</span><span class="text-red-600 font-bold" id="cart-total">0 ₫</span></div><button onclick="processCheckout(this)" class="w-full bg-red-600 hover:bg-red-700 text-white py-3 rounded-xl font-bold transition shadow-lg uppercase flex items-center justify-center gap-2"><i class="fas fa-paper-plane"></i> <span id="checkout-btn-text">Đặt Hàng Ngay</span></button></div></div></div>
+    <div id="invoice-modal" class="fixed inset-0 bg-black/70 z-[120] hidden flex items-center justify-center backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300 p-4"><div class="bg-white rounded-2xl w-full max-w-sm shadow-2xl relative transform scale-95 transition-transform duration-300 flex flex-col max-h-[90vh]"><div class="flex justify-between items-center p-3 border-b border-gray-100"><h3 class="font-bold text-gray-700 uppercase text-xs">Hóa Đơn Của Bạn</h3><button onclick="closeInvoice()" class="text-gray-400 hover:text-red-600 p-2"><i class="fas fa-times text-xl"></i></button></div><div class="overflow-y-auto flex-1 bg-gray-100 p-4 custom-scroll"><div id="invoice-capture" class="bg-yellow-50 p-4 rounded-xl border-4 border-double border-yellow-200 relative overflow-hidden shadow-sm mx-auto max-w-[320px]"><div class="absolute top-0 right-0 opacity-10 u-text-primary transform rotate-12 pointer-events-none"><i class="fas fa-store text-9xl"></i></div><div class="text-center border-b-2 border-dashed border-gray-300 pb-4 mb-4 relative z-10"><div class="flex justify-center mb-2"><div class="w-14 h-14 u-bg-primary rounded-full flex items-center justify-center text-white border-2 border-yellow-400 shadow-md"><i class="fas fa-receipt text-2xl"></i></div></div><h2 class="text-xl font-bold uppercase u-text-primary font-serif-custom tracking-wide">Hóa Đơn Đặt Hàng</h2><p class="text-xs text-gray-500" id="inv-shop-name">Shop Online</p><p class="text-xs text-gray-400 mt-1 italic">Ngày: <span id="inv-date"></span></p></div><div class="text-sm mb-4 relative z-10 space-y-2 bg-white/60 p-3 rounded-lg border border-yellow-100"><p class="flex text-gray-700"><span class="font-bold w-20 text-gray-500">Khách hàng:</span> <span id="inv-name" class="font-bold"></span></p><p class="flex text-gray-700"><span class="font-bold w-20 text-gray-500">Điện thoại:</span> <span id="inv-phone" class="font-medium"></span></p><p class="flex text-gray-700"><span class="font-bold w-20 text-gray-500">Địa chỉ:</span> <span id="inv-addr" class="font-medium"></span></p></div><div id="inv-items" class="text-sm space-y-2 mb-4 border-b-2 border-dashed border-gray-300 pb-4 relative z-10"></div><div class="flex justify-between items-end mb-2 relative z-10"><span class="text-gray-600 font-medium">TỔNG CỘNG:</span><span class="text-2xl font-bold text-red-600" id="inv-total"></span></div><p class="text-right text-[10px] text-gray-500 italic relative z-10">(*Chưa bao gồm phí vận chuyển)</p><div class="mt-6 pt-4 border-t border-gray-200 text-center relative z-10"><p class="font-serif-custom u-text-primary font-bold text-sm">Cảm ơn &amp; Hẹn Gặp Lại!</p><p class="text-[10px] text-gray-400" id="inv-footer-url">website.com</p></div></div></div><div class="p-3 bg-white border-t border-gray-100 grid grid-cols-2 gap-2 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] z-10"><button onclick="downloadInvoice()" class="col-span-1 bg-gray-100 hover:bg-gray-200 text-gray-700 py-2.5 rounded-lg font-bold text-xs flex flex-col items-center justify-center gap-1 transition"><i class="fas fa-download text-lg"></i> <span>Tải Ảnh</span></button><button onclick="sendToZalo()" class="col-span-1 bg-blue-600 hover:bg-blue-700 text-white py-2.5 rounded-lg font-bold text-xs flex flex-col items-center justify-center gap-1 transition shadow-md"><i class="fas fa-paper-plane text-lg"></i> <span>Gửi Zalo</span></button></div></div></div>
+
+    <!-- 4. ADMIN & LOGIN -->
+    <div id="login-modal" class="fixed inset-0 bg-black/80 z-[150] flex items-center justify-center backdrop-blur-sm hidden"><div class="bg-white p-6 rounded-xl w-full max-w-sm shadow-2xl relative"><div class="text-center mb-6"><i class="fas fa-lock text-4xl u-text-primary mb-2"></i><h3 class="text-xl font-bold text-gray-800">Đăng Nhập Quản Trị</h3><p class="text-sm text-gray-500">Vui lòng nhập mật khẩu để tiếp tục</p></div><input type="password" id="login-pass" class="w-full border border-gray-300 p-3 rounded-lg text-center font-bold text-lg focus:ring-2 focus:ring-gray-400 outline-none mb-4" placeholder="••••••"><div class="flex gap-3"><button onclick="closeLogin()" class="flex-1 bg-gray-200 hover:bg-gray-300 text-gray-700 py-2 rounded-lg font-bold">Hủy</button><button onclick="submitLogin()" class="flex-1 u-bg-primary hover:opacity-90 text-white py-2 rounded-lg font-bold transition">Đăng Nhập</button></div></div></div>
+    <div id="universal-modal" class="fixed inset-0 bg-black/60 z-[100] hidden flex items-center justify-center backdrop-blur-sm overflow-y-auto py-10"><div class="bg-white rounded-xl w-full max-w-lg shadow-2xl p-6 relative my-auto"><h3 class="text-xl font-bold text-gray-800 mb-4" id="uni-modal-title">Tiêu đề</h3><form id="uni-form" class="space-y-4"><div id="uni-fields"></div><div class="flex gap-3 mt-6 pt-4 border-t"><button type="button" onclick="closeModal()" class="flex-1 bg-gray-100 hover:bg-gray-200 text-gray-700 py-2 rounded-lg font-medium transition">Hủy</button><button type="submit" class="flex-1 u-bg-primary hover:opacity-90 text-white py-2 rounded-lg font-bold transition shadow">Lưu Lại</button></div></form></div></div>
+    <!-- Message Modal -->
+    <div id="message-modal" class="fixed inset-0 bg-black/50 z-[110] flex items-center justify-center backdrop-blur-sm transition-opacity duration-200 opacity-0 pointer-events-none hidden"><div class="bg-white rounded-xl shadow-2xl p-6 max-w-sm w-full mx-4 transform scale-95 transition-transform duration-200 flex flex-col items-center text-center"><div id="msg-icon" class="text-4xl mb-3 text-green-600"><i class="fas fa-check-circle"></i></div><h3 id="msg-title" class="text-lg font-bold text-gray-800 mb-2">Thành công</h3><p id="msg-text" class="text-gray-600 text-sm mb-6">Đăng nhập quản trị thành công!</p><div class="flex gap-3 w-full" id="msg-actions"><button id="msg-ok-btn" class="flex-1 u-bg-primary hover:opacity-90 text-white py-2 rounded-lg font-bold transition">Đồng ý</button></div></div></div>
+    <div id="customer-notify" class="fixed bottom-4 left-4 bg-white p-3 rounded-lg shadow-xl border border-gray-200 flex items-center gap-3 z-40 transform transition-all duration-500 max-w-[280px] hidden md:flex translate-y-32 opacity-0"><img id="notify-avatar" src="https://ui-avatars.com/api/?name=Chị Lan&amp;background=random" class="w-10 h-10 rounded-full border border-gray-200"><div><div class="flex items-center gap-2"><h5 id="notify-name" class="font-bold text-gray-800 text-xs">Chị Lan</h5><span id="notify-time" class="text-[10px] text-gray-400">2 phút trước</span></div><p class="text-[10px] text-gray-500">Đã đặt: <span id="notify-product" class="u-text-primary font-medium">1kg Mứt</span></p></div><button onclick="closeNotify()" class="absolute top-1 right-1 text-gray-300 hover:text-gray-500"><i class="fas fa-times text-[10px]"></i></button></div>
+
+    <main id="view-admin" class="max-w-7xl mx-auto px-4 py-6 mb-20">
+        <div class="bg-white rounded-lg shadow-md border border-gray-200 min-h-[600px] flex flex-col">
+            <div class="border-b border-gray-200 px-6 py-4 flex justify-between items-center bg-gray-50 rounded-t-lg"><div class="flex items-center gap-2 u-text-primary text-xl font-bold"><i class="fas fa-th-large"></i> Quản Trị Hệ Thống</div><button onclick="switchView('home')" class="bg-white border border-gray-300 hover:bg-gray-100 text-gray-600 px-4 py-2 rounded text-sm font-medium transition flex items-center gap-2"><i class="fas fa-sign-out-alt"></i> Về Trang Chủ</button></div>
+            <div class="flex border-b border-gray-200 overflow-x-auto">
+                <button onclick="switchAdminTab('products')" id="tab-btn-products" class="admin-tab-inactive px-6 py-3 text-sm focus:outline-none whitespace-nowrap">Sản Phẩm</button>
+                <button onclick="switchAdminTab('categories')" id="tab-btn-categories" class="admin-tab-inactive px-6 py-3 text-sm focus:outline-none whitespace-nowrap">Danh Mục</button>
+                <button onclick="switchAdminTab('banners')" id="tab-btn-banners" class="admin-tab-inactive px-6 py-3 text-sm focus:outline-none whitespace-nowrap">Banner</button>
+                <button onclick="switchAdminTab('news')" id="tab-btn-news" class="admin-tab-inactive px-6 py-3 text-sm focus:outline-none whitespace-nowrap">Tin Tức</button>
+                <button onclick="switchAdminTab('reviews')" id="tab-btn-reviews" class="admin-tab-inactive px-6 py-3 text-sm focus:outline-none whitespace-nowrap">Đánh Giá</button>
+                <button onclick="switchAdminTab('settings')" id="tab-btn-settings" class="admin-tab-active px-6 py-3 text-sm focus:outline-none whitespace-nowrap">Cấu Hình</button>
+            </div>
+            <div class="p-6 flex-1 bg-gray-50 overflow-y-auto">
+                <div id="admin-view-products" class="space-y-4 hidden">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="font-bold text-gray-700">Danh sách sản phẩm</h3>
+                    <button onclick="openModal('product')" class="u-bg-primary text-white px-4 py-2 rounded text-sm shadow hover:opacity-90"><i class="fas fa-plus mr-1"></i> Thêm Món</button>
+                </div>
+                <div class="bg-white rounded border border-gray-200 overflow-hidden">
+                    <table class="w-full text-sm text-left">
+                        <thead class="bg-gray-100 text-gray-500 font-bold uppercase text-xs">
+                            <tr><th class="p-3">Ảnh</th><th class="p-3">Tên</th><th class="p-3">Giá</th><th class="p-3 text-center">Tác vụ</th></tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-100">
+                            
+                                <tr>
+                                    <td class="p-3"><img src="https://cdn.tgdd.vn/Files/2019/02/20/1150868/cach-lam-kim-chi-cai-thao-truyen-thong-han-quoc-gion-ngon-chuan-vi-202201140954371490.jpg" class="w-10 h-10 rounded border"></td>
+                                    <td class="p-3 font-bold text-gray-700">Kim Chi Hàn Quốc</td>
+                                    <td class="p-3 text-red-600 font-bold">100.000 ₫</td>
+                                    <td class="p-3 text-center space-x-2">
+                                        <button onclick="openModal('product', 1001)" class="text-blue-500 hover:bg-blue-50 p-2 rounded"><i class="fas fa-edit"></i></button>
+                                        <button onclick="deleteItem('products', 1001)" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="p-3"><img src="https://bizweb.dktcdn.net/thumb/1024x1024/100/356/055/products/mien-dong-dien-bien-loai-1.jpg" class="w-10 h-10 rounded border"></td>
+                                    <td class="p-3 font-bold text-gray-700">MIẾN DONG ĐIỆN BIÊN</td>
+                                    <td class="p-3 text-red-600 font-bold">80.000 ₫</td>
+                                    <td class="p-3 text-center space-x-2">
+                                        <button onclick="openModal('product', 1002)" class="text-blue-500 hover:bg-blue-50 p-2 rounded"><i class="fas fa-edit"></i></button>
+                                        <button onclick="deleteItem('products', 1002)" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            
+                        </tbody>
+                    </table>
+                </div></div>
+                <div id="admin-view-categories" class="hidden space-y-4">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="font-bold text-gray-700">Danh mục sản phẩm</h3>
+                    <button onclick="openModal('category')" class="bg-blue-600 text-white px-4 py-2 rounded text-sm shadow hover:bg-blue-700"><i class="fas fa-plus mr-1"></i> Thêm Danh Mục</button>
+                </div>
+                <div class="bg-white rounded border border-gray-200 overflow-hidden">
+                    <table class="w-full text-sm text-left">
+                        <thead class="bg-gray-100 text-gray-500 font-bold uppercase text-xs"><tr><th class="p-3">Tên Danh Mục</th><th class="p-3 text-center">Tác vụ</th></tr></thead>
+                        <tbody class="divide-y divide-gray-100">
+                            
+                                <tr>
+                                    <td class="p-3 font-medium">Mứt Tết</td>
+                                    <td class="p-3 text-center space-x-2">
+                                        <button onclick="openModal('category', 0)" class="text-blue-500 hover:bg-blue-50 p-2 rounded"><i class="fas fa-edit"></i></button>
+                                        <button onclick="deleteItem('categories', 0)" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="p-3 font-medium">Đồ Khô</td>
+                                    <td class="p-3 text-center space-x-2">
+                                        <button onclick="openModal('category', 1)" class="text-blue-500 hover:bg-blue-50 p-2 rounded"><i class="fas fa-edit"></i></button>
+                                        <button onclick="deleteItem('categories', 1)" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="p-3 font-medium">Đặc Sản</td>
+                                    <td class="p-3 text-center space-x-2">
+                                        <button onclick="openModal('category', 2)" class="text-blue-500 hover:bg-blue-50 p-2 rounded"><i class="fas fa-edit"></i></button>
+                                        <button onclick="deleteItem('categories', 2)" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="p-3 font-medium">Quà Biếu</td>
+                                    <td class="p-3 text-center space-x-2">
+                                        <button onclick="openModal('category', 3)" class="text-blue-500 hover:bg-blue-50 p-2 rounded"><i class="fas fa-edit"></i></button>
+                                        <button onclick="deleteItem('categories', 3)" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            
+                        </tbody>
+                    </table>
+                </div></div>
+                <div id="admin-view-banners" class="hidden space-y-4">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="font-bold text-gray-700">Quản lý Banner</h3>
+                    <button onclick="openModal('banner')" class="bg-green-600 text-white px-4 py-2 rounded text-sm shadow hover:bg-green-700"><i class="fas fa-plus mr-1"></i> Thêm Banner</button>
+                </div>
+                <div class="bg-white rounded border border-gray-200 overflow-hidden">
+                    <table class="w-full text-sm text-left">
+                        <thead class="bg-gray-100 text-gray-500 font-bold uppercase text-xs"><tr><th class="p-3">Ảnh</th><th class="p-3">Tiêu đề</th><th class="p-3 text-center">Tác vụ</th></tr></thead>
+                        <tbody class="divide-y divide-gray-100">
+                            
+                                <tr>
+                                    <td class="p-3"><img src="https://img.freepik.com/premium-photo/candied-ginger-tet-holiday-vietnam_110488-1886.jpg" class="w-20 h-10 object-cover rounded"></td>
+                                    <td class="p-3 font-medium">Mứt Tết Cổ Truyền</td>
+                                    <td class="p-3 text-center space-x-2">
+                                        <button onclick="openModal('banner', 2001)" class="text-blue-500 hover:bg-blue-50 p-2 rounded"><i class="fas fa-edit"></i></button>
+                                        <button onclick="deleteItem('banners', 2001)" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="p-3"><img src="https://bizweb.dktcdn.net/thumb/1024x1024/100/356/055/products/mien-dong-dien-bien-loai-1.jpg" class="w-20 h-10 object-cover rounded"></td>
+                                    <td class="p-3 font-medium">Đặc Sản Vùng Cao</td>
+                                    <td class="p-3 text-center space-x-2">
+                                        <button onclick="openModal('banner', 2002)" class="text-blue-500 hover:bg-blue-50 p-2 rounded"><i class="fas fa-edit"></i></button>
+                                        <button onclick="deleteItem('banners', 2002)" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            
+                                <tr>
+                                    <td class="p-3"><img src="https://upload.wikimedia.org/wikipedia/commons/4/43/B%C3%A1nh_ch%C6%B0ng_tranh_kh%C3%BAc.jpg" class="w-20 h-10 object-cover rounded"></td>
+                                    <td class="p-3 font-medium">Bánh Chưng Xanh</td>
+                                    <td class="p-3 text-center space-x-2">
+                                        <button onclick="openModal('banner', 2003)" class="text-blue-500 hover:bg-blue-50 p-2 rounded"><i class="fas fa-edit"></i></button>
+                                        <button onclick="deleteItem('banners', 2003)" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            
+                        </tbody>
+                    </table>
+                </div></div>
+                <div id="admin-view-news" class="hidden space-y-4">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="font-bold text-gray-700">Tin tức &amp; Bài viết</h3>
+                    <button onclick="openModal('news')" class="bg-purple-600 text-white px-4 py-2 rounded text-sm shadow hover:bg-purple-700"><i class="fas fa-plus mr-1"></i> Viết Bài Mới</button>
+                </div>
+                <div class="bg-white rounded border border-gray-200 overflow-hidden">
+                    <table class="w-full text-sm text-left">
+                        <thead class="bg-gray-100 text-gray-500 font-bold uppercase text-xs"><tr><th class="p-3">Ảnh</th><th class="p-3">Tiêu đề</th><th class="p-3 text-center">Tác vụ</th></tr></thead>
+                        <tbody class="divide-y divide-gray-100">
+                            
+                                <tr>
+                                    <td class="p-3"><img src="https://vinmec-prod.s3.amazonaws.com/images/20190123_082337_077399_gio-lua.max-1800x1800.jpg" class="w-10 h-10 rounded object-cover"></td>
+                                    <td class="p-3 font-bold text-gray-700 line-clamp-1">Cách chọn Giò Lụa ngon ngày Tết</td>
+                                    <td class="p-3 text-center space-x-2">
+                                        <button onclick="openModal('news', 3001)" class="text-blue-500 hover:bg-blue-50 p-2 rounded"><i class="fas fa-edit"></i></button>
+                                        <button onclick="deleteItem('news', 3001)" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            
+                        </tbody>
+                    </table>
+                </div></div>
+                <div id="admin-view-reviews" class="hidden space-y-4">
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="font-bold text-gray-700">Đánh giá khách hàng</h3>
+                    <button onclick="openModal('review')" class="bg-yellow-600 text-white px-4 py-2 rounded text-sm shadow hover:bg-yellow-700"><i class="fas fa-plus mr-1"></i> Thêm Đánh Giá</button>
+                </div>
+                <div class="bg-white rounded border border-gray-200 overflow-hidden">
+                    <table class="w-full text-sm text-left">
+                        <thead class="bg-gray-100 text-gray-500 font-bold uppercase text-xs"><tr><th class="p-3">Khách hàng</th><th class="p-3">Lời bình</th><th class="p-3 text-center">Tác vụ</th></tr></thead>
+                        <tbody class="divide-y divide-gray-100">
+                            
+                                <tr>
+                                    <td class="p-3 font-bold">Chị Lan Anh</td>
+                                    <td class="p-3 italic text-gray-500 line-clamp-1">"Nem chua giòn..."</td>
+                                    <td class="p-3 text-center space-x-2">
+                                        <button onclick="openModal('review', 4001)" class="text-blue-500 hover:bg-blue-50 p-2 rounded"><i class="fas fa-edit"></i></button>
+                                        <button onclick="deleteItem('reviews', 4001)" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            
+                        </tbody>
+                    </table>
+                </div></div>
+                <div id="admin-view-settings" class="space-y-6 pb-12">
+                    <div class="bg-white p-4 rounded shadow-sm border border-gray-200"><h3 class="font-bold text-gray-700 mb-3 border-b pb-2">Quản lý File &amp; Dữ Liệu</h3><div class="grid grid-cols-1 md:grid-cols-2 gap-3"><button onclick="downloadWeb()" class="bg-indigo-600 text-white px-4 py-3 rounded text-sm font-bold shadow hover:bg-indigo-700 transition flex items-center justify-center gap-2"><i class="fas fa-code"></i> Tải Mã Nguồn Web (.html)</button><button onclick="backupData()" class="bg-green-600 text-white px-4 py-3 rounded text-sm font-bold shadow hover:bg-green-700 transition flex items-center justify-center gap-2"><i class="fas fa-file-export"></i> Sao Lưu Dữ Liệu (.json)</button><div class="col-span-1 md:col-span-2 mt-2"><details class="bg-gray-50 p-2 rounded border border-gray-200"><summary class="text-xs font-bold text-gray-500 cursor-pointer">Khôi phục dữ liệu (Nhập JSON)</summary><div class="mt-2 flex gap-2"><input type="text" id="import-json" placeholder="Dán dữ liệu JSON vào đây..." class="flex-1 border p-2 rounded text-xs"><button onclick="restoreData()" class="bg-gray-600 text-white px-3 py-1 rounded text-xs font-bold whitespace-nowrap">Khôi phục</button></div></details></div></div><p class="text-[10px] text-gray-400 mt-2 italic">* "Tải Mã Nguồn": Tải file web để chạy offline. "Sao Lưu": Tải dữ liệu sản phẩm để tránh mất mát.</p></div>
+                    <div class="bg-white p-4 rounded shadow-sm border border-gray-200"><h3 class="font-bold text-gray-700 mb-3 border-b pb-2">Bảo mật</h3><div class="flex gap-2 items-center"><label class="text-sm font-bold text-gray-500 whitespace-nowrap">Mật khẩu Admin:</label><input type="password" id="admin-pass-input" class="flex-1 border p-2 rounded text-sm" placeholder="Mặc định: 123456"><button onclick="saveAdminPass()" class="bg-red-600 text-white px-4 py-2 rounded text-sm font-bold shadow hover:bg-red-700 transition">Đổi mật khẩu</button></div></div>
+                    <div class="bg-white p-4 rounded shadow-sm border border-gray-200"><div class="flex justify-between items-center mb-3 border-b pb-2"><h3 class="font-bold text-gray-700">Cấu hình Chữ Chạy</h3><button onclick="addMarqueeItem()" class="bg-blue-600 text-white px-3 py-1 rounded text-xs"><i class="fas fa-plus mr-1"></i>Thêm dòng</button></div><div id="marquee-admin-list" class="space-y-2 mb-4 max-h-48 overflow-y-auto"><div class="flex gap-2 items-center"><input type="text" value="🎉 Chúc Mừng Năm Mới! Kính chúc Quý khách một năm An Khang Thịnh Vượng!" class="marquee-input-item flex-1 border p-2 rounded text-sm" onchange="updateMarqueeItem(0,this.value)"><button onclick="deleteMarqueeItem(0)" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button></div><div class="flex gap-2 items-center"><input type="text" value="☎️ Hotline/Zalo: 0986.342.163" class="marquee-input-item flex-1 border p-2 rounded text-sm" onchange="updateMarqueeItem(1,this.value)"><button onclick="deleteMarqueeItem(1)" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button></div><div class="flex gap-2 items-center"><input type="text" value="🚚 Giao hàng hỏa tốc" class="marquee-input-item flex-1 border p-2 rounded text-sm" onchange="updateMarqueeItem(2,this.value)"><button onclick="deleteMarqueeItem(2)" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button></div></div><button onclick="saveMarquee()" class="bg-blue-600 text-white px-4 py-2 rounded text-sm w-full font-bold shadow hover:bg-blue-700 transition">Lưu Cấu Hình Chữ Chạy</button></div>
+                    <div class="bg-white p-4 rounded shadow-sm border border-gray-200"><div class="flex justify-between items-center mb-3 border-b pb-2"><h3 class="font-bold text-gray-700">Thông báo đơn hàng ảo</h3><button onclick="openModal('notif_item')" class="bg-green-600 text-white px-3 py-1 rounded text-xs"><i class="fas fa-plus mr-1"></i>Thêm</button></div><div class="max-h-48 overflow-y-auto"><table class="w-full text-sm text-left"><thead class="bg-gray-100 text-gray-500 font-bold uppercase text-xs"><tr><th class="p-2">Tên Khách</th><th class="p-2">Sản phẩm</th><th class="p-2">Thời gian</th><th class="p-2 w-20 text-center">Tác vụ</th></tr></thead><tbody id="admin-notif-table" class="divide-y divide-gray-100">
+                <tr class="border-b border-gray-50">
+                    <td class="p-2 text-xs font-bold">Chị Lan</td>
+                    <td class="p-2 text-xs text-gray-500">1kg Mứt</td>
+                    <td class="p-2 text-xs text-gray-500">2 phút trước</td>
+                    <td class="p-2 text-center space-x-1">
+                        <button onclick="openModal('notif_item', 0)" class="text-blue-500 hover:bg-blue-100 p-1 rounded"><i class="fas fa-edit"></i></button>
+                        <button onclick="deleteItem('notifs', 0)" class="text-red-500 hover:bg-red-50 p-1 rounded"><i class="fas fa-times"></i></button>
+                    </td>
+                </tr>
+            </tbody></table></div></div>
+                    <div class="bg-white p-4 rounded shadow-sm border border-gray-200"><h3 class="font-bold text-gray-700 mb-3 border-b pb-2">Cấu hình Chân trang (Footer)</h3><div class="grid grid-cols-1 md:grid-cols-2 gap-4"><div><label class="block text-xs font-bold text-gray-500 uppercase mb-1">Địa chỉ</label><input type="text" id="footer-addr-input" class="w-full border p-2 rounded text-sm"></div><div><label class="block text-xs font-bold text-gray-500 uppercase mb-1">Số điện thoại</label><input type="text" id="footer-phone-input" class="w-full border p-2 rounded text-sm"></div><div><label class="block text-xs font-bold text-gray-500 uppercase mb-1">Email</label><input type="text" id="footer-email-input" class="w-full border p-2 rounded text-sm"></div><div><label class="block text-xs font-bold text-gray-500 uppercase mb-1">Giới thiệu ngắn</label><textarea id="footer-about-input" class="w-full border p-2 rounded text-sm h-10"></textarea></div></div><div class="grid grid-cols-3 gap-2 mt-2"><input type="text" id="footer-fb-input" placeholder="Link Facebook" class="border p-2 rounded text-sm"><input type="text" id="footer-zalo-input" placeholder="Link Zalo" class="border p-2 rounded text-sm"><input type="text" id="footer-tiktok-input" placeholder="Link TikTok" class="border p-2 rounded text-sm"></div><button onclick="saveFooter()" class="bg-gray-800 text-white px-4 py-2 rounded text-sm w-full font-bold shadow hover:bg-gray-900 transition mt-4">Lưu Cấu Hình Chân Trang</button></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const KEYS = { PROD: 'cq_prods_v76', CAT: 'cq_cats_v76', BAN: 'cq_bans_v76', NEWS: 'cq_news_v76', CART: 'cq_cart_v76', REV: 'cq_reviews_v76', SET: 'cq_settings_v76', STATS: 'cq_stats_v1' };
+        
+        // Data Defaults
+        const defCats = ["Mứt Tết", "Đồ Khô", "Đặc Sản", "Quà Biếu"];
+        const defProds = [
+            { id: 1001, name: "Kim Chi Hàn Quốc", price: 100000, unit: "hộp", discount: 10, category: "Đồ Khô", image: "https://cdn.tgdd.vn/Files/2019/02/20/1150868/cach-lam-kim-chi-cai-thao-truyen-thong-han-quoc-gion-ngon-chuan-vi-202201140954371490.jpg", desc: "Kim chi cải thảo chuẩn vị Hàn.", sold: 533 },
+            { id: 1002, name: "MIẾN DONG ĐIỆN BIÊN", price: 80000, unit: "kg", discount: 0, category: "Đồ Khô", image: "https://bizweb.dktcdn.net/thumb/1024x1024/100/356/055/products/mien-dong-dien-bien-loai-1.jpg", desc: "Miến dong nguyên chất, không sạn.", sold: 537 }
+        ];
+        const defBans = [
+            { id: 2001, img: "https://img.freepik.com/premium-photo/candied-ginger-tet-holiday-vietnam_110488-1886.jpg", title: "Mứt Tết Cổ Truyền" }, 
+            { id: 2002, img: "https://bizweb.dktcdn.net/thumb/1024x1024/100/356/055/products/mien-dong-dien-bien-loai-1.jpg", title: "Đặc Sản Vùng Cao" },
+            { id: 2003, img: "https://upload.wikimedia.org/wikipedia/commons/4/43/B%C3%A1nh_ch%C6%B0ng_tranh_kh%C3%BAc.jpg", title: "Bánh Chưng Xanh" }
+        ];
+        const defNews = [{ id: 3001, title: "Cách chọn Giò Lụa ngon ngày Tết", img: "https://vinmec-prod.s3.amazonaws.com/images/20190123_082337_077399_gio-lua.max-1800x1800.jpg", tag: "Mẹo Vặt", date: "15/01", video: "https://www.youtube.com/watch?v=dQw4w9WgXcQ" }];
+        const defReviews = [{ id: 4001, name: "Chị Lan Anh", location: "Hà Nội", comment: "Nem chua giòn...", rating: 5, avatar: "https://ui-avatars.com/api/?name=Lan+Anh&background=ffedd5&color=c2410c" }];
+        const defSettings = {
+            logo: "", adminPass: "123456",
+            shopName: "NEM CHUA THANH HÓA", shopSlogan: "Đậm Đà Hương Vị Xứ Thanh", themeColor: "#15803d",
+            marqueeItems: ["🎉 Chúc Mừng Năm Mới! Kính chúc Quý khách một năm An Khang Thịnh Vượng!", "☎️ Hotline/Zalo: 0986.342.163", "🚚 Giao hàng hỏa tốc"],
+            notifs: [{ n: "Chị Lan", p: "1kg Mứt", t: "2 phút trước" }],
+            footer: { address: "Phường Bảo Vinh, Long Khánh", phone: "0986342163", email: "giahuylongkhanh@gmail.com", fb: "#", zalo: "https://zalo.me/0986342163", tiktok: "#", about: "Chợ Quê Online chuyên cung cấp các loại đặc sản vùng miền, quà biếu Tết chất lượng cao. Cam kết an toàn vệ sinh thực phẩm." }
+        };
+
+        // State Init
+        let state = {
+            products: JSON.parse(localStorage.getItem(KEYS.PROD)) || defProds,
+            categories: JSON.parse(localStorage.getItem(KEYS.CAT)) || defCats,
+            banners: JSON.parse(localStorage.getItem(KEYS.BAN)) || defBans,
+            news: JSON.parse(localStorage.getItem(KEYS.NEWS)) || defNews,
+            reviews: JSON.parse(localStorage.getItem(KEYS.REV)) || defReviews,
+            settings: JSON.parse(localStorage.getItem(KEYS.SET)) || defSettings,
+            cart: JSON.parse(localStorage.getItem(KEYS.CART)) || [],
+            totalVisits: parseInt(localStorage.getItem(KEYS.STATS)) || 85430
+        };
+        state.totalVisits++; localStorage.setItem(KEYS.STATS, state.totalVisits);
+        
+        // Ensure defaults & Fix missing IDs (Auto-Sanitizer)
+        if(!state.settings.footer) state.settings.footer = defSettings.footer;
+        if(state.settings.logo === undefined) state.settings.logo = "";
+        if(!state.settings.adminPass) state.settings.adminPass = "123456";
+        if(!state.settings.themeColor) state.settings.themeColor = "#15803d";
+        
+        const fixId = (list) => list.map(i => { if(!i.id) i.id = Date.now() + Math.floor(Math.random()*100000); return i; });
+        state.products = fixId(state.products);
+        state.banners = fixId(state.banners);
+        state.news = fixId(state.news);
+        state.reviews = fixId(state.reviews);
+        if(!state.settings.notifs) state.settings.notifs = defSettings.notifs;
+
+        let currentFilter = 'all';
+        let currSlide = 0;
+        let slideInterval;
+        let autoScrollInterval;
+        let currentModalType = '';
+        const GAS_API_URL = ""; 
+
+        // --- CORE FUNCTIONS (Clean & Global) ---
+        function init() {
+            switchView('home'); // FORCE HOME VIEW ON LOAD
+            
+            renderStore(); renderAdmin(); updateCartUI(); 
+            startBannerSlide(); startNotificationLoop(); 
+            setTimeout(() => { startAutoScroll(); }, 100);
+            renderMarquee(); updateFooterStats(); renderFooter(); loadAdminSettings(); renderLogo(); renderBanners();
+            const floatBtn = document.getElementById('floating-zalo-btn');
+            if(floatBtn && state.settings.footer.zalo) floatBtn.href = state.settings.footer.zalo;
+            setTimeout(() => document.getElementById('loading-overlay').classList.add('opacity-0', 'pointer-events-none'), 500);
+            document.title = state.settings.shopName + " - " + state.settings.shopSlogan;
+        }
+
+        function save() {
+            localStorage.setItem(KEYS.PROD, JSON.stringify(state.products));
+            localStorage.setItem(KEYS.CAT, JSON.stringify(state.categories));
+            localStorage.setItem(KEYS.BAN, JSON.stringify(state.banners));
+            localStorage.setItem(KEYS.NEWS, JSON.stringify(state.news));
+            localStorage.setItem(KEYS.REV, JSON.stringify(state.reviews));
+            localStorage.setItem(KEYS.SET, JSON.stringify(state.settings));
+            localStorage.setItem(KEYS.CART, JSON.stringify(state.cart));
+        }
+
+        function formatMoney(n) { return n.toLocaleString('vi-VN') + ' ₫'; }
+        function calculateFinalPrice(price, discount) { if (!discount || discount <= 0) return price; return price * (1 - discount / 100); }
+
+        // --- GLOBAL DELETE ITEM (THE FIX) ---
+        window.deleteItem = function(type, id) {
+            if (!confirm("Bạn có chắc muốn xóa mục này?")) return;
+            
+            if (type === 'products') {
+                state.products = state.products.filter(p => p.id != id);
+            } else if (type === 'categories') {
+                state.categories.splice(id, 1); // Delete by Index
+            } else if (type === 'banners') {
+                 state.banners = state.banners.filter(b => b.id != id); // Delete by ID
+            } else if (type === 'news') {
+                 state.news = state.news.filter(n => n.id != id);
+            } else if (type === 'reviews') {
+                 state.reviews = state.reviews.filter(r => r.id != id);
+            } else if (type === 'notifs') {
+                state.settings.notifs.splice(id, 1); // Delete by Index
+            }
+            
+            save();
+            renderAdmin();
+            renderStore();
+            if (type === 'banners') renderBanners();
+            showMsg("Thành công", "Đã xóa thành công!", "text-green-600");
+        };
+
+        // Banner Functions
+        function renderBanners() {
+            const track = document.getElementById('banner-track');
+            if(!track) return;
+            const slidesHtml = state.banners.map(b => `<div class="w-full h-full flex-shrink-0 bg-cover bg-center transition-all duration-700" style="background-image: url('${b.img}')"></div>`).join('');
+            track.innerHTML = slidesHtml;
+            upSlide(); 
+        }
+
+        function upSlide(){
+            const track = document.getElementById('banner-track');
+            const title = document.getElementById('banner-title');
+            if (track) track.style.transform = `translateX(-${currSlide * 100}%)`;
+            if (title && state.banners[currSlide]) {
+                title.style.opacity = 0;
+                setTimeout(() => { title.innerText = state.banners[currSlide].title; title.style.opacity = 1; }, 300);
+            }
+        }
+        function nextSlide() { currSlide = (currSlide + 1) % state.banners.length; upSlide(); }
+        function prevSlide() { currSlide = (currSlide - 1 + state.banners.length) % state.banners.length; upSlide(); }
+        function startBannerSlide() { if(slideInterval) clearInterval(slideInterval); slideInterval = setInterval(nextSlide, 5000); }
+
+        // Render Functions
+        function renderStore() { 
+            const catList = document.getElementById('category-list-client'); 
+            if(catList) catList.innerHTML = `<li><button onclick="filterCategory('all')" class="w-full text-left px-4 py-3 font-bold u-text-primary border-l-4 u-border-primary bg-gray-50 transition"><i class="fas fa-circle text-[6px] mr-2 align-middle"></i> Tất cả</button></li>` + state.categories.map(c => `<li><button onclick="filterCategory('${c}')" class="w-full text-left px-4 py-3 text-gray-600 hover:u-text-primary hover:bg-gray-50 transition"><i class="fas fa-circle text-[6px] text-gray-300 mr-2 align-middle"></i> ${c}</button></li>`).join(''); 
+            
+            const newsList = document.getElementById('news-list-client'); 
+            if(newsList) newsList.innerHTML = state.news.map(n => `
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden group news-card cursor-pointer hover:shadow-md transition relative" onclick="viewNews(${n.id})">
+                    <div class="h-48 overflow-hidden relative">
+                        <img src="${n.img}" class="w-full h-full object-cover transition duration-500 news-img">
+                        ${n.video ? '<div class="absolute inset-0 flex items-center justify-center bg-black/20 group-hover:bg-black/10 transition"><div class="w-12 h-12 u-bg-primary text-white rounded-full flex items-center justify-center shadow-lg transform group-hover:scale-110 transition"><i class="fas fa-play"></i></div></div>' : ''}
+                    </div>
+                    <div class="p-5">
+                        <div class="text-[10px] u-text-primary font-bold uppercase mb-2">${n.tag}</div>
+                        <h4 class="font-bold text-gray-800 mb-2 leading-tight u-hover-text-primary line-clamp-2">${n.title}</h4>
+                        <div class="flex justify-between items-center text-[10px] text-gray-400">
+                            <span><i class="far fa-clock mr-1"></i> ${n.date}</span>
+                            ${n.video ? '<span class="u-text-primary font-bold"><i class="fab fa-youtube mr-1"></i> Xem Video</span>' : ''}
+                        </div>
+                    </div>
+                </div>`).join(''); 
+            
+            const reviewsList = document.getElementById('reviews-list-client'); 
+            if(reviewsList) reviewsList.innerHTML = state.reviews.map(r => `<div class="bg-white p-6 rounded-2xl shadow-sm border border-red-50 relative transform hover:-translate-y-1 transition duration-300"><i class="fas fa-quote-left text-4xl text-gray-200 absolute top-4 left-4"></i><p class="text-gray-600 italic mb-6 relative z-10 pt-4 leading-relaxed">"${r.comment}"</p><div class="flex items-center gap-3 border-t border-gray-100 pt-4"><img src="${r.avatar}" class="w-12 h-12 rounded-full border-2 border-white shadow-sm"><div><h5 class="font-bold text-sm text-gray-800">${r.name}</h5><div class="text-[11px] text-gray-400 flex items-center gap-1"><i class="fas fa-map-marker-alt"></i> ${r.location}</div></div><div class="ml-auto text-yellow-400 text-xs">${'<i class="fas fa-star"></i>'.repeat(r.rating)}</div></div></div>`).join(''); 
+            
+            filterCategory('all'); renderTopSelling(); 
+        }
+
+        function filterCategory(cat) { currentFilter = cat; const search = document.getElementById('search-input') ? document.getElementById('search-input').value.toLowerCase() : ''; let filtered = state.products.filter(p => (cat==='all'||p.category===cat) && p.name.toLowerCase().includes(search)); const countEl = document.getElementById('product-count'); if(countEl) countEl.innerText = `Tổng: ${filtered.length} món`; const list = document.getElementById('product-list'); const emptyEl = document.getElementById('empty-search'); if(list && emptyEl) { if(filtered.length === 0) { list.innerHTML=''; emptyEl.classList.remove('hidden'); } else { emptyEl.classList.add('hidden'); list.innerHTML = filtered.map(p => { let priceHtml = `<span class="text-red-600 font-bold text-lg">${formatMoney(p.price)} / ${p.unit||'sp'}</span>`; let badge = ''; if(p.discount > 0) { const old = p.price / (1 - p.discount/100); priceHtml = `<span class="text-red-600 font-bold text-lg">${formatMoney(calculateFinalPrice(p.price, p.discount))} / ${p.unit||'sp'}</span><span class="text-xs text-gray-400 line-through ml-2">${formatMoney(p.price)}</span>`; badge = `<div class="absolute top-2 right-2 bg-yellow-400 text-red-700 text-[10px] font-bold px-2 py-1 rounded shadow-sm">-${p.discount}%</div>`; } return `<div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-all duration-300 group flex flex-col h-full"><div class="relative h-48 overflow-hidden bg-gray-100 group" onclick="viewProductDetail(${p.id})"><img src="${p.image}" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">${badge}${p.video?'<div class="absolute bottom-2 left-2 bg-black/50 text-white text-[10px] px-2 py-1 rounded backdrop-blur-sm"><i class="fas fa-video mr-1"></i> Video</div>':''}</div><div class="p-3 flex flex-col flex-1"><div class="text-[10px] u-text-primary font-bold uppercase mb-1">${p.category}</div><h4 class="text-sm font-bold text-gray-800 line-clamp-2 min-h-[40px] mb-1 u-hover-text-primary cursor-pointer" onclick="viewProductDetail(${p.id})">${p.name}</h4><div class="mt-auto"><div class="flex items-center mb-3">${priceHtml}</div><button onclick="addToCart(${p.id})" class="w-full bg-red-600 hover:bg-red-700 text-white font-bold text-xs py-2 rounded-lg transition flex items-center justify-center gap-2"><i class="fas fa-cart-plus"></i> THÊM VÀO GIỎ</button></div></div></div>`; }).join(''); } } }
+        function searchProducts() { filterCategory(currentFilter); }
+        function scrollToProducts() { const el = document.getElementById('product-section'); if(el) el.scrollIntoView({behavior: 'smooth'}); }
+
+        function viewNews(id) { const n = state.news.find(x => x.id == id); if(n && n.video) { window.open(n.video, '_blank'); } else { alert("Bài viết: " + (n ? n.title : "") + "\n(Nội dung chi tiết đang cập nhật)"); } }
+        
+        function viewProductDetail(id) { const p = state.products.find(x => x.id === id); if(!p) return; document.getElementById('detail-main-img').src = p.image; document.getElementById('detail-category').innerText = p.category; document.getElementById('detail-name').innerText = p.name; let finalPrice = calculateFinalPrice(p.price, p.discount); document.getElementById('detail-price').innerText = formatMoney(finalPrice) + ' / ' + (p.unit||'sp'); document.getElementById('detail-desc').innerText = p.desc || "Mô tả đang cập nhật..."; if(p.discount > 0) { document.getElementById('detail-old-price').innerText = formatMoney(p.price); document.getElementById('detail-old-price').classList.remove('hidden'); document.getElementById('detail-discount').innerText = `-${p.discount}%`; document.getElementById('detail-discount').classList.remove('hidden'); } else { document.getElementById('detail-old-price').classList.add('hidden'); document.getElementById('detail-discount').classList.add('hidden'); } const thumbContainer = document.getElementById('detail-thumbnails'); let thumbsHtml = `<img src="${p.image}" class="w-16 h-16 rounded border hover:u-border-primary cursor-pointer object-cover" onclick="swapImage(this.src)">`; if(p.img2) thumbsHtml += `<img src="${p.img2}" class="w-16 h-16 rounded border hover:u-border-primary cursor-pointer object-cover" onclick="swapImage(this.src)">`; if(p.img3) thumbsHtml += `<img src="${p.img3}" class="w-16 h-16 rounded border hover:u-border-primary cursor-pointer object-cover" onclick="swapImage(this.src)">`; if(p.img4) thumbsHtml += `<img src="${p.img4}" class="w-16 h-16 rounded border hover:u-border-primary cursor-pointer object-cover" onclick="swapImage(this.src)">`; thumbContainer.innerHTML = thumbsHtml; const btn = document.getElementById('detail-add-btn'); btn.onclick = function() { addToCart(p.id); closeProductDetail(); }; const modal = document.getElementById('product-detail-modal'); modal.classList.remove('hidden'); setTimeout(() => { modal.classList.remove('opacity-0', 'pointer-events-none'); modal.children[0].classList.remove('scale-95'); modal.children[0].classList.add('scale-100'); }, 10); document.body.classList.add('modal-active'); }
+        function closeProductDetail() { const modal = document.getElementById('product-detail-modal'); modal.classList.add('opacity-0', 'pointer-events-none'); modal.children[0].classList.remove('scale-100'); modal.children[0].classList.add('scale-95'); setTimeout(() => { modal.classList.add('hidden'); document.body.classList.remove('modal-active'); }, 300); }
+        function swapImage(src) { document.getElementById('detail-main-img').src = src; }
+        
+        function renderTopSelling() { 
+            const list = document.getElementById('top-selling-list');
+            if(!list) return;
+            list.innerHTML = '';
+            const top = [...state.products].sort((a,b)=>(b.sold||0)-(a.sold||0)).slice(0,5); 
+            const itemsHtml = top.map(p => {
+                let finalPrice = calculateFinalPrice(p.price, p.discount);
+                return `<div class="flex items-center gap-3 p-3 bg-white hover:bg-gray-50 rounded-xl transition cursor-pointer group border border-gray-100 shadow-sm" onclick="viewProductDetail(${p.id})"><img src="${p.image}" class="w-14 h-14 rounded-lg object-cover border border-gray-200"><div class="flex-1"><h4 class="text-sm font-bold text-gray-800 group-hover:text-red-600 line-clamp-1">${p.name}</h4><div class="text-red-600 font-bold text-xs mt-1">${formatMoney(finalPrice)} / ${p.unit||'sp'}</div></div><span class="text-[10px] text-gray-500 bg-gray-100 px-2 py-1 rounded-full whitespace-nowrap">Bán ${p.sold||0}</span></div>`;
+            }).join('');
+            list.innerHTML = itemsHtml + itemsHtml + itemsHtml; 
+        }
+        
+        function startAutoScroll() { } // Use CSS animation instead
+
+        function addToCart(id) { const prod = state.products.find(p=>p.id==id); const exist = state.cart.find(i=>i.id==id); if(exist) exist.quantity++; else state.cart.push({...prod, quantity:1}); save(); updateCartUI(); const b = document.getElementById('cart-badge'); if(b) { b.parentElement.classList.add('scale-110'); setTimeout(()=>b.parentElement.classList.remove('scale-110'), 200); } }
+        function updateCartUI() { const total = state.cart.reduce((s,i)=>s+i.quantity,0); const b = document.getElementById('cart-badge'); if(b) { b.innerText = total; b.classList.toggle('hidden', total===0); } const list = document.getElementById('cart-items'); const form = document.getElementById('checkout-form'); if(list) { if(state.cart.length===0) { list.innerHTML=`<div class="text-center py-10 text-gray-400"><p>Giỏ trống</p></div>`; document.getElementById('cart-total').innerText='0 ₫'; form.classList.add('hidden'); return; } form.classList.remove('hidden'); let money=0; list.innerHTML = state.cart.map(i=>{ let finalPrice = calculateFinalPrice(i.price, i.discount); money+=finalPrice*i.quantity; return `<div class="flex justify-between items-center bg-white p-2 rounded mb-2 border border-gray-100"><img src="${i.image}" class="w-10 h-10 rounded object-cover"><div class="flex-1 px-2"><span class="text-xs font-bold block line-clamp-1">${i.name}</span><span class="text-xs text-gray-500">${formatMoney(finalPrice)} / ${i.unit||'sp'} x${i.quantity}</span></div><button onclick="remCart(${i.id})" class="text-red-500"><i class="fas fa-times"></i></button></div>`; }).join(''); document.getElementById('cart-total').innerText=formatMoney(money); } }
+        function remCart(id) { state.cart = state.cart.filter(i=>i.id!=id); save(); updateCartUI(); }
+        function toggleCart() { const m=document.getElementById('cart-modal'); if(m.classList.contains('hidden')){m.classList.remove('hidden'); setTimeout(()=> {m.classList.remove('opacity-0','pointer-events-none'); m.children[0].classList.remove('scale-95');}, 10);}else{m.classList.add('opacity-0','pointer-events-none'); m.children[0].classList.add('scale-95'); setTimeout(()=>m.classList.add('hidden'),300);} }
+        function processCheckout(btn) { if(state.cart.length === 0) return showMsg('Lỗi', 'Giỏ hàng trống!', 'text-red-600'); const name = document.getElementById('cust-name').value.trim(); const phone = document.getElementById('cust-phone').value.trim(); const addr = document.getElementById('cust-addr').value.trim(); let isValid = true; if(!name) { document.getElementById('cust-name').classList.add('border-red-500'); isValid = false; } if(!phone) { document.getElementById('cust-phone').classList.add('border-red-500'); isValid = false; } if(!addr) { document.getElementById('cust-addr').classList.add('border-red-500'); isValid = false; } if(!isValid) return; const originalText = document.getElementById('checkout-btn-text').innerText; if(btn) { btn.disabled = true; document.getElementById('checkout-btn-text').innerHTML = '<i class="fas fa-spinner fa-spin"></i> Đang xử lý...'; } setTimeout(() => { const today = new Date().toLocaleDateString('vi-VN'); let total = 0; const itemsHtml = state.cart.map(i => { let finalPrice = calculateFinalPrice(i.price, i.discount); total += finalPrice * i.quantity; return `<div class="flex justify-between border-b border-dashed border-red-200 py-1"><span>${i.name} <span class="text-xs text-gray-500">x${i.quantity} ${i.unit||'sp'}</span></span><span class="font-medium">${formatMoney(finalPrice * i.quantity)}</span></div>`; }).join(''); document.getElementById('inv-date').innerText = today; document.getElementById('inv-name').innerText = name; document.getElementById('inv-phone').innerText = phone; document.getElementById('inv-addr').innerText = addr; document.getElementById('inv-items').innerHTML = itemsHtml; document.getElementById('inv-total').innerText = formatMoney(total); document.getElementById('inv-shop-name').innerText = state.settings.shopName; document.getElementById('inv-footer-url').innerText = state.settings.shopName; toggleCart(); const invModal = document.getElementById('invoice-modal'); invModal.classList.remove('hidden'); setTimeout(() => { invModal.classList.remove('opacity-0', 'pointer-events-none'); invModal.children[0].classList.remove('scale-95'); invModal.children[0].classList.add('scale-100'); }, 10); if(btn) { btn.disabled = false; document.getElementById('checkout-btn-text').innerText = originalText; } }, 1000); }
+        function closeInvoice() { const modal = document.getElementById('invoice-modal'); modal.classList.add('opacity-0', 'pointer-events-none'); modal.children[0].classList.remove('scale-100'); modal.children[0].classList.add('scale-95'); setTimeout(() => modal.classList.add('hidden'), 300); state.cart = []; document.getElementById('cust-name').value = ''; document.getElementById('cust-phone').value = ''; document.getElementById('cust-addr').value = ''; save(); updateCartUI(); scrollToProducts(); }
+        function downloadInvoice() { const element = document.getElementById('invoice-capture'); html2canvas(element, { useCORS: true }).then(canvas => { const link = document.createElement('a'); link.download = 'Hoa-Don-' + Date.now() + '.png'; link.href = canvas.toDataURL(); link.click(); }); }
+        function sendToZalo() { const zaloLink = state.settings.footer.zalo || "https://zalo.me/0986342163"; window.open(zaloLink, '_blank'); closeInvoice(); }
+        function showGuide() { showMsg("Hướng Dẫn Mua Hàng", "1. Chọn món ăn muốn mua.\n2. Bấm 'Thêm vào giỏ'.\n3. Bấm vào nút 'Giỏ Hàng' ở góc trên.\n4. Bấm 'Đặt hàng ngay'.\n5. Điền thông tin vào hóa đơn.\n6. Tải ảnh hoặc Gửi Zalo để chốt đơn.", "text-blue-600", null, "Đã hiểu"); }
+        function showMsg(title, text, colorClass, callback, btnText = "Đồng ý") { const modal = document.getElementById('message-modal'); document.getElementById('msg-title').innerText = title; document.getElementById('msg-text').innerText = text; const icon = document.getElementById('msg-icon'); if(colorClass.includes('red')) icon.innerHTML = '<i class="fas fa-exclamation-circle"></i>'; else icon.innerHTML = '<i class="fas fa-check-circle"></i>'; icon.className = `text-4xl mb-3 ${colorClass}`; const btn = document.getElementById('msg-ok-btn'); btn.innerText = btnText; btn.onclick = function() { modal.classList.add('opacity-0', 'pointer-events-none'); setTimeout(() => modal.classList.add('hidden'), 200); if(callback) callback(); }; modal.classList.remove('hidden'); setTimeout(() => modal.classList.remove('opacity-0', 'pointer-events-none'), 10); }
+
+        function renderLogo() { const c = document.getElementById('logo-wrapper'); const nameEl = document.getElementById('header-shop-name'); const sloganEl = document.getElementById('header-shop-slogan'); if(c) { if(state.settings.logo && state.settings.logo.trim() !== "") { c.innerHTML = `<img src="${state.settings.logo}" class="w-full h-full object-cover">`; } else { c.innerHTML = `<i class="fas fa-leaf text-xl"></i>`; } } if(nameEl) nameEl.innerText = state.settings.shopName; if(sloganEl) sloganEl.innerText = state.settings.shopSlogan; document.title = state.settings.shopName + " - " + state.settings.shopSlogan; }
+        function switchView(v) { window.scrollTo({top:0, behavior:'smooth'}); document.getElementById('view-store').classList.toggle('hidden', v==='admin'); document.getElementById('view-admin').classList.toggle('hidden', v!=='admin'); document.getElementById('floating-widgets').classList.toggle('hidden', v==='admin'); }
+        function startNotificationLoop(){const el=document.getElementById('customer-notify');let idx=0;setInterval(()=>{if(state.settings.notifs.length===0||!el)return;const c=state.settings.notifs[idx];document.getElementById('notify-name').innerText=c.n;document.getElementById('notify-product').innerText=c.p;document.getElementById('notify-time').innerText=c.t;document.getElementById('notify-avatar').src=`https://ui-avatars.com/api/?name=${c.n}&background=random`;el.classList.remove('translate-y-32','opacity-0');setTimeout(()=>el.classList.add('translate-y-32','opacity-0'),4000);idx=(idx+1)%state.settings.notifs.length;},8000);}
+        function closeNotify(){document.getElementById('customer-notify').classList.add('hidden');}
+        
+        function renderAdmin() {
+            const productsHTML = `
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="font-bold text-gray-700">Danh sách sản phẩm</h3>
+                    <button onclick="openModal('product')" class="u-bg-primary text-white px-4 py-2 rounded text-sm shadow hover:opacity-90"><i class="fas fa-plus mr-1"></i> Thêm Món</button>
+                </div>
+                <div class="bg-white rounded border border-gray-200 overflow-hidden">
+                    <table class="w-full text-sm text-left">
+                        <thead class="bg-gray-100 text-gray-500 font-bold uppercase text-xs">
+                            <tr><th class="p-3">Ảnh</th><th class="p-3">Tên</th><th class="p-3">Giá</th><th class="p-3 text-center">Tác vụ</th></tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-100">
+                            ${state.products.map(p => `
+                                <tr>
+                                    <td class="p-3"><img src="${p.image}" class="w-10 h-10 rounded border"></td>
+                                    <td class="p-3 font-bold text-gray-700">${p.name}</td>
+                                    <td class="p-3 text-red-600 font-bold">${formatMoney(p.price)}</td>
+                                    <td class="p-3 text-center space-x-2">
+                                        <button onclick="openModal('product', ${p.id})" class="text-blue-500 hover:bg-blue-50 p-2 rounded"><i class="fas fa-edit"></i></button>
+                                        <button onclick="deleteItem('products', ${p.id})" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            `).join('')}
+                        </tbody>
+                    </table>
+                </div>`;
+            document.getElementById('admin-view-products').innerHTML = productsHTML;
+
+            const catsHTML = `
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="font-bold text-gray-700">Danh mục sản phẩm</h3>
+                    <button onclick="openModal('category')" class="bg-blue-600 text-white px-4 py-2 rounded text-sm shadow hover:bg-blue-700"><i class="fas fa-plus mr-1"></i> Thêm Danh Mục</button>
+                </div>
+                <div class="bg-white rounded border border-gray-200 overflow-hidden">
+                    <table class="w-full text-sm text-left">
+                        <thead class="bg-gray-100 text-gray-500 font-bold uppercase text-xs"><tr><th class="p-3">Tên Danh Mục</th><th class="p-3 text-center">Tác vụ</th></tr></thead>
+                        <tbody class="divide-y divide-gray-100">
+                            ${state.categories.map((c,i) => `
+                                <tr>
+                                    <td class="p-3 font-medium">${c}</td>
+                                    <td class="p-3 text-center space-x-2">
+                                        <button onclick="openModal('category', ${i})" class="text-blue-500 hover:bg-blue-50 p-2 rounded"><i class="fas fa-edit"></i></button>
+                                        <button onclick="deleteItem('categories', ${i})" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            `).join('')}
+                        </tbody>
+                    </table>
+                </div>`;
+            document.getElementById('admin-view-categories').innerHTML = catsHTML;
+
+            const bannersHTML = `
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="font-bold text-gray-700">Quản lý Banner</h3>
+                    <button onclick="openModal('banner')" class="bg-green-600 text-white px-4 py-2 rounded text-sm shadow hover:bg-green-700"><i class="fas fa-plus mr-1"></i> Thêm Banner</button>
+                </div>
+                <div class="bg-white rounded border border-gray-200 overflow-hidden">
+                    <table class="w-full text-sm text-left">
+                        <thead class="bg-gray-100 text-gray-500 font-bold uppercase text-xs"><tr><th class="p-3">Ảnh</th><th class="p-3">Tiêu đề</th><th class="p-3 text-center">Tác vụ</th></tr></thead>
+                        <tbody class="divide-y divide-gray-100">
+                            ${state.banners.map(b => `
+                                <tr>
+                                    <td class="p-3"><img src="${b.img}" class="w-20 h-10 object-cover rounded"></td>
+                                    <td class="p-3 font-medium">${b.title}</td>
+                                    <td class="p-3 text-center space-x-2">
+                                        <button onclick="openModal('banner', ${b.id})" class="text-blue-500 hover:bg-blue-50 p-2 rounded"><i class="fas fa-edit"></i></button>
+                                        <button onclick="deleteItem('banners', ${b.id})" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            `).join('')}
+                        </tbody>
+                    </table>
+                </div>`;
+            document.getElementById('admin-view-banners').innerHTML = bannersHTML;
+
+            const newsHTML = `
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="font-bold text-gray-700">Tin tức & Bài viết</h3>
+                    <button onclick="openModal('news')" class="bg-purple-600 text-white px-4 py-2 rounded text-sm shadow hover:bg-purple-700"><i class="fas fa-plus mr-1"></i> Viết Bài Mới</button>
+                </div>
+                <div class="bg-white rounded border border-gray-200 overflow-hidden">
+                    <table class="w-full text-sm text-left">
+                        <thead class="bg-gray-100 text-gray-500 font-bold uppercase text-xs"><tr><th class="p-3">Ảnh</th><th class="p-3">Tiêu đề</th><th class="p-3 text-center">Tác vụ</th></tr></thead>
+                        <tbody class="divide-y divide-gray-100">
+                            ${state.news.map(n => `
+                                <tr>
+                                    <td class="p-3"><img src="${n.img}" class="w-10 h-10 rounded object-cover"></td>
+                                    <td class="p-3 font-bold text-gray-700 line-clamp-1">${n.title}</td>
+                                    <td class="p-3 text-center space-x-2">
+                                        <button onclick="openModal('news', ${n.id})" class="text-blue-500 hover:bg-blue-50 p-2 rounded"><i class="fas fa-edit"></i></button>
+                                        <button onclick="deleteItem('news', ${n.id})" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            `).join('')}
+                        </tbody>
+                    </table>
+                </div>`;
+            document.getElementById('admin-view-news').innerHTML = newsHTML;
+
+            const reviewsHTML = `
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="font-bold text-gray-700">Đánh giá khách hàng</h3>
+                    <button onclick="openModal('review')" class="bg-yellow-600 text-white px-4 py-2 rounded text-sm shadow hover:bg-yellow-700"><i class="fas fa-plus mr-1"></i> Thêm Đánh Giá</button>
+                </div>
+                <div class="bg-white rounded border border-gray-200 overflow-hidden">
+                    <table class="w-full text-sm text-left">
+                        <thead class="bg-gray-100 text-gray-500 font-bold uppercase text-xs"><tr><th class="p-3">Khách hàng</th><th class="p-3">Lời bình</th><th class="p-3 text-center">Tác vụ</th></tr></thead>
+                        <tbody class="divide-y divide-gray-100">
+                            ${state.reviews.map(r => `
+                                <tr>
+                                    <td class="p-3 font-bold">${r.name}</td>
+                                    <td class="p-3 italic text-gray-500 line-clamp-1">"${r.comment}"</td>
+                                    <td class="p-3 text-center space-x-2">
+                                        <button onclick="openModal('review', ${r.id})" class="text-blue-500 hover:bg-blue-50 p-2 rounded"><i class="fas fa-edit"></i></button>
+                                        <button onclick="deleteItem('reviews', ${r.id})" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            `).join('')}
+                        </tbody>
+                    </table>
+                </div>`;
+            document.getElementById('admin-view-reviews').innerHTML = reviewsHTML;
+
+            renderAdminMarquee();
+            renderNotifsTable();
+        }
+
+        function renderNotifsTable() {
+            document.getElementById('admin-notif-table').innerHTML = state.settings.notifs.map((n,i) => `
+                <tr class="border-b border-gray-50">
+                    <td class="p-2 text-xs font-bold">${n.n}</td>
+                    <td class="p-2 text-xs text-gray-500">${n.p}</td>
+                    <td class="p-2 text-xs text-gray-500">${n.t}</td>
+                    <td class="p-2 text-center space-x-1">
+                        <button onclick="openModal('notif_item', ${i})" class="text-blue-500 hover:bg-blue-100 p-1 rounded"><i class="fas fa-edit"></i></button>
+                        <button onclick="deleteItem('notifs', ${i})" class="text-red-500 hover:bg-red-50 p-1 rounded"><i class="fas fa-times"></i></button>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        function switchAdminTab(tab){['products','categories','banners','news','reviews','settings'].forEach(t=>{document.getElementById(`admin-view-${t}`).classList.add('hidden');const btn=document.getElementById(`tab-btn-${t}`);if(btn)btn.className=(t===tab)?"admin-tab-active px-6 py-3 text-sm focus:outline-none whitespace-nowrap":"admin-tab-inactive px-6 py-3 text-sm focus:outline-none whitespace-nowrap";});document.getElementById(`admin-view-${tab}`).classList.remove('hidden');}
+        function renderAdminMarquee(){const list=document.getElementById('marquee-admin-list');if(list)list.innerHTML=state.settings.marqueeItems.map((item,i)=>`<div class="flex gap-2 items-center"><input type="text" value="${item}" class="marquee-input-item flex-1 border p-2 rounded text-sm" onchange="updateMarqueeItem(${i},this.value)"><button onclick="deleteMarqueeItem(${i})" class="text-red-500 hover:bg-red-50 p-2 rounded"><i class="fas fa-trash"></i></button></div>`).join('');}
+        function addMarqueeItem(){if(!state.settings.marqueeItems)state.settings.marqueeItems=[];state.settings.marqueeItems.push("Nội dung mới...");save();renderMarquee();}
+        function deleteMarqueeItem(i){state.settings.marqueeItems.splice(i,1);save();renderMarquee();}
+        function updateMarqueeItem(i,v){state.settings.marqueeItems[i]=v;}
+        function saveMarquee(){const inputs=document.querySelectorAll('.marquee-input-item');const n=[];inputs.forEach(inp=>n.push(inp.value));state.settings.marqueeItems=n;save();renderMarquee();showMsg("Thành công", "Đã lưu chữ chạy!", "text-green-600");}
+        function renderMarquee(){const c=document.getElementById('marquee-content-display');if(c&&state.settings.marqueeItems)c.innerHTML=state.settings.marqueeItems.map(i=>`<span>${i}</span>`).join('');renderAdminMarquee();}
+        function loadAdminSettings(){loadAdminFooter();const l=document.getElementById('logo-input');if(l)l.value=state.settings.logo||'';}
+        function loadAdminFooter(){const f=state.settings.footer;if(!f)return;document.getElementById('footer-addr-input').value=f.address||'';document.getElementById('footer-phone-input').value=f.phone||'';document.getElementById('footer-email-input').value=f.email||'';document.getElementById('footer-about-input').value=f.about||'';document.getElementById('footer-fb-input').value=f.fb||'';document.getElementById('footer-zalo-input').value=f.zalo||'';document.getElementById('footer-tiktok-input').value=f.tiktok||'';}
+        function saveFooter(){state.settings.footer={address:document.getElementById('footer-addr-input').value,phone:document.getElementById('footer-phone-input').value,email:document.getElementById('footer-email-input').value,about:document.getElementById('footer-about-input').value,fb:document.getElementById('footer-fb-input').value,zalo:document.getElementById('footer-zalo-input').value,tiktok:document.getElementById('footer-tiktok-input').value};save();renderFooter();const b=document.getElementById('floating-zalo-btn');if(b)b.href=state.settings.footer.zalo;showMsg("Thành công", "Đã lưu chân trang!", "text-green-600");}
+        function renderFooter(){const f=state.settings.footer;if(!f)return;document.getElementById('footer-contact-display').innerHTML=`<li class="flex items-start gap-3"><i class="fas fa-map-marker-alt mt-1 text-red-500 text-lg"></i><span>${f.address}</span></li><li class="flex items-center gap-3"><i class="fas fa-phone-alt text-red-500 text-lg"></i><span class="text-lg font-bold text-white">${f.phone}</span></li><li class="flex items-center gap-3"><i class="fas fa-envelope text-red-500 text-lg"></i><span>${f.email}</span></li>`;document.getElementById('footer-socials-display').innerHTML=`<a href="${f.fb}" class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center hover:bg-blue-700 transition shadow-lg transform hover:-translate-y-1"><i class="fab fa-facebook-f text-lg"></i></a><a href="${f.zalo}" class="w-10 h-10 rounded-full bg-blue-400 flex items-center justify-center hover:bg-blue-500 transition shadow-lg transform hover:-translate-y-1 relative"><span class="font-bold text-white text-[10px] font-sans">Zalo</span></a><a href="${f.tiktok}" class="w-10 h-10 rounded-full bg-pink-600 flex items-center justify-center hover:bg-pink-700 transition shadow-lg transform hover:-translate-y-1"><i class="fab fa-tiktok text-lg"></i></a>`;document.getElementById('footer-about-display').innerText=f.about;}
+        function updateFooterStats(){document.getElementById('stat-total').innerText=state.totalVisits.toLocaleString();document.getElementById('stat-online').innerText=Math.floor(Math.random()*100+50);document.getElementById('stat-today').innerText=Math.floor(Math.random()*700+800).toLocaleString();}
+        function renderLogo(){const c=document.getElementById('logo-wrapper');if(!c)return;if(state.settings.logo&&state.settings.logo.trim()!="")c.innerHTML=`<img src="${state.settings.logo}" class="w-full h-full object-cover">`;else c.innerHTML=`<i class="fas fa-leaf text-xl"></i>`;}
+        function saveLogo(){const v=document.getElementById('logo-input').value;state.settings.logo=v;save();renderLogo();showMsg("Thành công", "Đã lưu Logo!", "text-green-600");}
+        function downloadWeb() {const h=document.documentElement.outerHTML;const b=new Blob([h],{type:'text/html'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='ChoQueOnline_Backup.html';a.click();}
+        function backupData() {const d=JSON.stringify(state,null,2);const b=new Blob([d],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='ChoQueOnline_Data.json';a.click();}
+        function restoreData() {const r=document.getElementById('import-json').value;try{const n=JSON.parse(r);if(n.products&&n.settings){state=n;save();alert("Khôi phục thành công!");location.reload();}else{alert("Dữ liệu lỗi!");}}catch(e){alert("Lỗi: "+e.message);}}
+        function openModal(type,id=null){currentModalType=type;const m=document.getElementById('universal-modal');const t=document.getElementById('uni-modal-title');const f=document.getElementById('uni-fields');document.getElementById('uni-form').reset();let h=`<input type="hidden" name="id" value="${id!==null?id:''}">`;
+        if(type==='product'){const i=id?state.products.find(p=>p.id==id):null;const o=state.categories.map(c=>`<option value="${c}" ${i&&i.category===c?'selected':''}>${c}</option>`).join('');t.innerText=i?"Sửa SP":"Thêm SP";f.innerHTML=`${h}<div class="mb-2"><label class="block text-xs font-bold text-gray-500 uppercase mb-1">Tên sản phẩm</label><input type="text" name="name" required placeholder="Nhập tên sản phẩm" value="${i?i.name:''}" class="w-full border p-2 rounded"></div><div class="mb-2"><label class="block text-xs font-bold text-gray-500 uppercase mb-1">Mô tả sản phẩm</label><textarea name="desc" placeholder="Mô tả chi tiết sản phẩm..." class="w-full border p-2 rounded h-20">${i?i.desc||'':''}</textarea></div><div class="grid grid-cols-4 gap-2"><div class="col-span-2"><label class="block text-xs font-bold text-gray-500 uppercase mb-1">Giá Gốc (VNĐ)</label><input type="number" name="price" required placeholder="0" value="${i?i.price:''}" class="w-full border p-2 rounded"></div><div><label class="block text-xs font-bold text-gray-500 uppercase mb-1">Đơn vị</label><input type="text" name="unit" placeholder="hộp, kg..." value="${i?i.unit||'':''}" class="w-full border p-2 rounded"></div><div><label class="block text-xs font-bold text-gray-500 uppercase mb-1">Giảm (%)</label><input type="number" name="discount" placeholder="0" value="${i?i.discount||0:''}" class="w-full border p-2 rounded"></div></div><div class="mb-2 mt-2"><label class="block text-xs font-bold text-gray-500 uppercase mb-1">Danh mục</label><select name="cat" class="w-full border p-2 rounded">${o}</select></div><div class="border-t pt-2"><label class="block text-xs font-bold text-gray-500 uppercase mb-1">Hình ảnh & Video</label><input type="url" name="img" required placeholder="Link Ảnh Chính" value="${i?i.image:''}" class="w-full border p-2 rounded mb-2"><div class="grid grid-cols-3 gap-2 mb-2"><input type="url" name="img2" placeholder="Link ảnh phụ 1" value="${i?i.img2||'':''}" class="w-full border p-2 rounded text-sm"><input type="url" name="img3" placeholder="Link ảnh phụ 2" value="${i?i.img3||'':''}" class="w-full border p-2 rounded text-sm"><input type="url" name="img4" placeholder="Link ảnh phụ 3" value="${i?i.img4||'':''}" class="w-full border p-2 rounded text-sm"></div><input type="url" name="video" placeholder="Link Video (Youtube/TikTok...)" value="${i?i.video||'':''}" class="w-full border p-2 rounded"></div>
+        <div class="mt-2 border-t pt-2"><label class="block text-xs font-bold text-gray-500 uppercase mb-1">Đã bán (Số lượng ảo để đẩy Top)</label><input type="number" name="sold" value="${i?i.sold||0:0}" class="w-full border p-2 rounded text-sm font-bold text-red-600"></div>`;}
+        else if(type==='category'){const v=(id!==null)?state.categories[id]:'';t.innerText="Danh Mục";f.innerHTML=`${h}<input type="text" name="name" required value="${v}" class="w-full border p-2 rounded" placeholder="Tên danh mục">`;}
+        else if(type==='banner'){const i=id?state.banners.find(b=>b.id==id):null;t.innerText="Banner";f.innerHTML=`${h}<input type="text" name="title" required value="${i?i.title:''}" class="w-full border p-2 rounded" placeholder="Tiêu đề"><input type="url" name="img" required value="${i?i.img:''}" class="w-full border p-2 rounded" placeholder="Link ảnh">`;}
+        else if(type==='news'){const i=id?state.news.find(n=>n.id==id):null;t.innerText="Tin Tức";f.innerHTML=`${h}<input type="text" name="title" required value="${i?i.title:''}" class="w-full border p-2 rounded" placeholder="Tiêu đề"><input type="text" name="tag" required value="${i?i.tag:''}" class="w-full border p-2 rounded" placeholder="Tag"><input type="url" name="img" required value="${i?i.img:''}" class="w-full border p-2 rounded" placeholder="Ảnh"><input type="url" name="video" placeholder="Link Video" value="${i?i.video||'':''}" class="w-full border p-2 rounded mt-2">`;}
+        else if(type==='review'){const i=id?state.reviews.find(r=>r.id==id):null;t.innerText="Đánh Giá";f.innerHTML=`${h}<input type="text" name="name" required value="${i?i.name:''}" class="w-full border p-2 rounded" placeholder="Tên"><div class="grid grid-cols-2 gap-2"><input type="text" name="location" required value="${i?i.location:''}" class="w-full border p-2 rounded" placeholder="Đ/c"><input type="number" name="rating" min="1" max="5" value="${i?i.rating:5}" class="w-full border p-2 rounded" placeholder="Sao"></div><textarea name="comment" required class="w-full border p-2 rounded h-24">${i?i.comment:''}</textarea>`;}
+        else if(type==='notif_item'){const i=(id!==null)?state.settings.notifs[id]:null;t.innerText="Thông Báo Ảo";f.innerHTML=`${h}<input type="text" name="name" required value="${i?i.n:''}" class="w-full border p-2 rounded" placeholder="Tên"><input type="text" name="prod" required value="${i?i.p:''}" class="w-full border p-2 rounded" placeholder="SP"><input type="text" name="time" required value="${i?i.t:'vừa xong'}" class="w-full border p-2 rounded" placeholder="Thời gian">`;}
+        m.classList.remove('hidden');}
+        function closeModal() { document.getElementById('universal-modal').classList.add('hidden'); }
+        document.getElementById('uni-form').onsubmit = function(e) {
+            e.preventDefault(); const fd = new FormData(e.target); const id = fd.get('id');
+            if(currentModalType==='product'){const d = { name: fd.get('name'), price: parseInt(fd.get('price')), discount: parseInt(fd.get('discount'))||0, category: fd.get('cat'), unit: fd.get('unit'), image: fd.get('img'), video: fd.get('video'), desc: fd.get('desc'), img2: fd.get('img2'), img3: fd.get('img3'), img4: fd.get('img4'), sold: parseInt(fd.get('sold'))||0 };if(id) { const idx=state.products.findIndex(p=>p.id==id); if(idx!=-1) state.products[idx]={...state.products[idx],...d}; } else state.products.push({id:Date.now(),...d,sold:0});}
+            else if(currentModalType==='category'){if(id!=='') state.categories[id]=fd.get('name'); else state.categories.push(fd.get('name'));}
+            else if(currentModalType==='banner'){const d = { title: fd.get('title'), img: fd.get('img') };if(id) { const idx=state.banners.findIndex(b=>b.id==id); if(idx!=-1) state.banners[idx]={...state.banners[idx],...d}; } else state.banners.push({id:Date.now(),...d});}
+            else if(currentModalType==='news'){const d = { title: fd.get('title'), tag: fd.get('tag'), img: fd.get('img'), video: fd.get('video'), date: new Date().toLocaleDateString('vi-VN') };if(id) { const idx=state.news.findIndex(n=>n.id==id); if(idx!=-1) state.news[idx]={...state.news[idx],...d}; } else state.news.push({id:Date.now(),...d});}
+            else if(currentModalType==='review'){const d = { name: fd.get('name'), location: fd.get('location'), comment: fd.get('comment'), rating: parseInt(fd.get('rating')), avatar: `https://ui-avatars.com/api/?name=${fd.get('name')}&background=random` };if(id) { const idx=state.reviews.findIndex(r=>r.id==id); if(idx!=-1) state.reviews[idx]={...state.reviews[idx],...d}; } else state.reviews.push({id:Date.now(),...d});}
+            else if(currentModalType==='notif_item'){const d = { n: fd.get('name'), p: fd.get('prod'), t: fd.get('time') };if(id!=='') state.settings.notifs[id]=d; else state.settings.notifs.push(d);}
+            save(); renderAdmin(); renderStore(); renderBanners(); closeModal();
+        }
+        function requestAdminAccess() { const isAuth = sessionStorage.getItem('isAdminAuth'); if (isAuth === 'true') { switchView('admin'); } else { document.getElementById('login-modal').classList.remove('hidden'); document.getElementById('login-pass').value = ''; document.getElementById('login-pass').focus(); } }
+        function closeLogin() { document.getElementById('login-modal').classList.add('hidden'); }
+        function submitLogin() { const input = document.getElementById('login-pass').value; if (input === state.settings.adminPass) { sessionStorage.setItem('isAdminAuth', 'true'); closeLogin(); switchView('admin'); showMsg("Thành công", "Đăng nhập quản trị thành công!", "text-green-600"); } else { showMsg("Lỗi", "Sai mật khẩu!", "text-red-600"); document.getElementById('login-pass').value = ''; } }
+        function saveAdminPass() { const newPass = document.getElementById('admin-pass-input').value; if(newPass && newPass.length > 3) { state.settings.adminPass = newPass; save(); showMsg("Thành công", "Đã đổi mật khẩu!", "text-green-600"); } else { showMsg("Lỗi", "Mật khẩu quá ngắn", "text-red-600"); } }
+
+        init();
+    </script>
+
+</body></html>
